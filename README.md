@@ -3,6 +3,15 @@
 This folder is a static professional portfolio based on the current career and
 evidence-bank documents. It has no build step and no package dependencies.
 
+The site now has:
+
+- a summary and timeline
+- a fusion and nuclear R&D chapter
+- a laser micromachining dissertation chapter
+- an engineering foresight chapter
+- a creative/astrophotography chapter
+- a comprehensive skill atlas
+
 ## Preview locally
 
 Open `index.html` directly in a browser, or run a local server:
