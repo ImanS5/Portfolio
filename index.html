@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A simple GitHub Pages workflow demo">
+    <title>Project Atlas — GitHub Pages Demo</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Project Atlas home">
+        <span class="brand-mark">A</span>
+        <span>Project Atlas</span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Toggle navigation</span>
+        <span aria-hidden="true">☰</span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="#overview">Overview</a>
+        <a href="#chapter">Chapter</a>
+        <a href="#notes">Notes</a>
+        <button id="theme-button" class="theme-button" type="button">Dark mode</button>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <p class="eyebrow">GitHub Pages workflow demo</p>
+        <h1 id="hero-title">A long-form project page, built without WordPress.</h1>
+        <p class="hero-copy">
+          This is a deliberately simple static site: one HTML file, one stylesheet,
+          and one small script. GitHub Pages can publish it directly.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#chapter">Read the demo chapter</a>
+          <a class="button button-secondary" href="#workflow">See the workflow</a>
+        </div>
+      </section>
+
+      <div class="page-layout">
+        <aside class="table-of-contents" aria-label="On this page">
+          <p class="toc-label">On this page</p>
+          <a href="#overview">Overview</a>
+          <a href="#chapter">Chapter 01</a>
+          <a href="#callout">Callout</a>
+          <a href="#notes">Notes</a>
+          <a href="#workflow">Publish workflow</a>
+        </aside>
+
+        <article>
+          <section id="overview" class="content-section">
+            <p class="section-number">01 / Overview</p>
+            <h2>What this demo proves</h2>
+            <p>
+              A static site can support chapter-style navigation, responsive layouts,
+              expandable details, theme switching, and clean typography without a CMS.
+            </p>
+            <div class="feature-grid">
+              <div class="feature-card">
+                <span>HTML</span>
+                <h3>Content and structure</h3>
+                <p>Semantic headings, sections, links, and accessible controls.</p>
+              </div>
+              <div class="feature-card">
+                <span>CSS</span>
+                <h3>Style and layout</h3>
+                <p>Responsive grids, typography, spacing, and light/dark themes.</p>
+              </div>
+              <div class="feature-card">
+                <span>JavaScript</span>
+                <h3>Small interactions</h3>
+                <p>Theme switching and mobile navigation without a framework.</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="chapter" class="content-section chapter-section">
+            <p class="section-number">02 / Chapter 01</p>
+            <h2>Building the first static page</h2>
+            <p class="lead">
+              Markdown is excellent for writing, but HTML gives you precise control
+              over the page structure and styling.
+            </p>
+            <p>
+              For a first workflow, HTML is the safest demonstration because GitHub
+              Pages can publish it immediately. Markdown can be added later when the
+              content becomes more important than custom layout.
+            </p>
+
+            <div id="callout" class="callout">
+              <p class="callout-title">Try this interaction</p>
+              <p>
+                Use the “Dark mode” control in the header. This is ordinary JavaScript:
+                no server, database, plugin, or WordPress theme is required.
+              </p>
+            </div>
+
+            <h3>What happens after a Git push?</h3>
+            <ol class="workflow-list">
+              <li><strong>Commit:</strong> save the current version of the files.</li>
+              <li><strong>Push:</strong> upload the commit to GitHub.</li>
+              <li><strong>Build:</strong> GitHub Pages publishes the static files.</li>
+              <li><strong>Visit:</strong> open the generated <code>github.io</code> URL.</li>
+            </ol>
+          </section>
+
+          <section id="notes" class="content-section">
+            <p class="section-number">03 / Notes</p>
+            <h2>Details that matter</h2>
+            <details>
+              <summary>What is public when the repository is private?</summary>
+              <p>
+                GitHub Pages publishes the website files to a public URL when the
+                account plan allows Pages from a private repository. The source
+                repository can remain private, but the rendered website is public.
+              </p>
+            </details>
+            <details>
+              <summary>Can I keep both the repository and Pages site private?</summary>
+              <p>
+                Yes, but only through GitHub Enterprise Cloud for an organization.
+                GitHub Free personal accounts cannot do this.
+              </p>
+            </details>
+            <details>
+              <summary>Do I need a framework?</summary>
+              <p>
+                No. This demo is plain HTML, CSS, and JavaScript. A framework is useful
+                only when the site needs component reuse, templating, or a build process.
+              </p>
+            </details>
+          </section>
+
+          <section id="workflow" class="content-section workflow-section">
+            <p class="section-number">04 / Publish workflow</p>
+            <h2>From local files to a live URL</h2>
+            <div class="terminal" aria-label="Example Git commands">
+              <p><span>$</span> git init</p>
+              <p><span>$</span> git add .</p>
+              <p><span>$</span> git commit -m "Create static Pages demo"</p>
+              <p><span>$</span> git push -u origin main</p>
+            </div>
+            <p>
+              Then enable Pages in the repository settings, choose the <strong>main</strong>
+              branch and <strong>/ (root)</strong> folder, and wait for the deployment.
+            </p>
+          </section>
+        </article>
+      </div>
+    </main>
+
+    <footer>
+      <p>Static demo for learning the GitHub Pages publishing workflow.</p>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
