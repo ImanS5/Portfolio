@@ -1,7 +1,7 @@
-# GitHub Pages workflow demo
+# Iman Jasni — professional portfolio demo
 
-This folder is a deliberately simple static website for learning the GitHub Pages
-publishing workflow. It has no build step and no package dependencies.
+This folder is a static professional portfolio based on the current career and
+evidence-bank documents. It has no build step and no package dependencies.
 
 ## Preview locally
 
@@ -24,7 +24,13 @@ Then visit `http://localhost:8000`.
 6. Select `main` and `/ (root)`, then save.
 7. Wait for the Pages deployment and open the generated URL.
 
-## Important privacy limit
+## Content and privacy
+
+The public page intentionally omits private phone and email details. The
+WordPress export and source CV documents should not be committed to this public
+repository.
+
+## Important GitHub Pages limit
 
 GitHub Free personal accounts cannot publish Pages from a private repository.
 GitHub Pro can keep the source repository private while publishing a public
