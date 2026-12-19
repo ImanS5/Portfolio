@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Iman Jasni's engineering philosophy: physical questions, visible assumptions, evidence and uncertainty.">
+    <title>Engineering Philosophy — Iman Jasni</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./index.html" aria-label="Iman Jasni home">
+        <span class="brand-mark">IJ</span><span>Iman Jasni</span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Toggle navigation</span><span aria-hidden="true">☰</span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="./index.html">Summary</a>
+        <a href="./fusion.html">Fusion</a>
+        <a href="./coursework.html">Coursework</a>
+        <a href="./rover.html">Robotics</a>
+        <a href="./evidence.html">Evidence</a>
+        <a href="./astro.html">Astro</a>
+        <a href="./creative.html">Creative</a>
+        <a href="./skills.html">Skill atlas</a>
+        <button id="theme-button" class="theme-button" type="button">Dark mode</button>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero page-hero" aria-labelledby="hero-title">
+        <p class="eyebrow">Working philosophy · long-form page</p>
+        <h1 id="hero-title">Make the reasoning visible before making the conclusion.</h1>
+        <p class="hero-copy">
+          A practical engineering philosophy for moving between models,
+          experiments, assumptions and decisions without pretending that
+          uncertainty has disappeared.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#principles">Read the principles</a>
+          <a class="button button-secondary" href="./sources.html#philosophy">View sources</a>
+        </div>
+      </section>
+
+      <div class="page-layout">
+        <aside class="table-of-contents">
+          <p class="toc-label">On this page</p>
+          <a href="#principles">Principles</a>
+          <a href="#question">Physical question</a>
+          <a href="#assumptions">Assumptions</a>
+          <a href="#evidence">Evidence</a>
+          <a href="#limits">Limits</a>
+          <a href="#sources">Sources</a>
+        </aside>
+
+        <article>
+          <section id="principles" class="content-section">
+            <p class="section-number">01 / Principles</p>
+            <h2>The method is intentionally simple and deliberately inspectable.</h2>
+            <p class="lead">
+              The aim is not to produce a polished answer. The aim is to make a
+              defensible answer possible by keeping the question, assumptions,
+              evidence and uncertainty connected.
+            </p>
+            <div class="feature-grid">
+              <div class="feature-card"><span>1</span><h3>Question first</h3><p>Define what physical or engineering decision the work is meant to support.</p></div>
+              <div class="feature-card"><span>2</span><h3>Assumptions visible</h3><p>State the model, boundary, units, source, material and measurement choices.</p></div>
+              <div class="feature-card"><span>3</span><h3>Evidence compared</h3><p>Check whether model, experiment and physical intuition agree — and investigate disagreement.</p></div>
+            </div>
+          </section>
+
+          <section id="question" class="content-section">
+            <p class="section-number">02 / Start with the physical question</p>
+            <h2>A good question constrains the method.</h2>
+            <p>
+              A question such as “does this work?” is too broad to guide a model or
+              experiment. It must be converted into something measurable: what
+              quantity is changing, over what range, under which boundary conditions,
+              and what decision depends on the result?
+            </p>
+            <details>
+              <summary>Open the practical test</summary>
+              <p>
+                Before choosing a tool, write the expected output, the scale of the
+                result, the relevant variables and the smallest observation that would
+                change the conclusion. If the question cannot be expressed this way,
+                the investigation is still at the framing stage.
+              </p>
+            </details>
+          </section>
+
+          <section id="assumptions" class="content-section">
+            <p class="section-number">03 / Keep assumptions visible</p>
+            <h2>Assumptions are part of the evidence.</h2>
+            <p>
+              A model is not only equations or code. It contains geometry, source
+              definitions, material conventions, boundary conditions, units,
+              simplifications and a chosen output. These choices should remain visible
+              because they determine whether a result is physically meaningful.
+            </p>
+            <details>
+              <summary>Open the assumption audit</summary>
+              <p>
+                Check units, dimensions, material conventions, source position,
+                boundary conditions, output definitions and the distinction between
+                a calculated quantity and a measured quantity. The shielding work
+                demonstrates why a non-physical ranking should trigger an input audit
+                before a conclusion is trusted.
+              </p>
+            </details>
+          </section>
+
+          <section id="evidence" class="content-section">
+            <p class="section-number">04 / Compare model and experiment</p>
+            <h2>Agreement is useful; disagreement is more informative.</h2>
+            <p>
+              A model should be compared with experiment at the level where both
+              describe the same physical quantity. This means preserving units,
+              uncertainties and measurement context while avoiding a false
+              precision that the evidence does not support.
+            </p>
+            <details>
+              <summary>Open the comparison pattern</summary>
+              <p>
+                Predict the output, define the measurement, run the experiment,
+                compare the same quantity, inspect the difference and decide whether
+                the discrepancy comes from the model, the measurement, the setup or
+                the interpretation. The hopping-robot project follows this pattern
+                through simulation, demonstrator and drop-test evidence.
+              </p>
+            </details>
+          </section>
+
+          <section id="limits" class="content-section">
+            <p class="section-number">05 / State where the evidence stops</p>
+            <h2>A limit is a useful engineering result.</h2>
+            <p>
+              A conclusion becomes stronger when it says what it cannot support.
+              The evidence limit is not a disclaimer added at the end; it defines the
+              boundary of the claim and tells the next investigator what to test.
+            </p>
+            <div class="callout">
+              <p class="callout-title">The working rule</p>
+              <p>
+                When a result does not make physical sense, stop, test the assumptions,
+                seek independent evidence and understand the discrepancy.
+              </p>
+            </div>
+          </section>
+
+          <section id="sources" class="content-section">
+            <p class="section-number">06 / Sources and citations</p>
+            <h2>Evidence behind the philosophy.</h2>
+            <p>
+              This page describes a working method. The project pages below are the
+              primary examples that show the method in use.
+            </p>
+            <ol class="citation-list">
+              <li><strong>[1] Fusion &amp; nuclear R&amp;D.</strong> <a href="./fusion.html#shielding">Shielding input audit and model checks</a>.</li>
+              <li><strong>[2] Hopping robot dynamics.</strong> <a href="./rover.html#model">Model-to-measurement workflow</a>.</li>
+              <li><strong>[3] Laser micromachining.</strong> <a href="./laser.html#limits">Evidence limits and constrained claims</a>.</li>
+              <li><strong>[4] Source index.</strong> <a href="./sources.html#philosophy">Public originals and local evidence records</a>.</li>
+            </ol>
+          </section>
+        </article>
+      </div>
+    </main>
+
+    <footer>
+      <p>Iman Jasni · Engineering philosophy</p>
+      <a href="./sources.html#philosophy">Sources &amp; citations</a>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+    <script src="./script.js"></script>
+  </body>
+</html>

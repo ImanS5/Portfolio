@@ -5,8 +5,12 @@ evidence-bank documents. It has no build step and no package dependencies.
 
 The site now has:
 
-- a summary and timeline
+- a shallow summary and branch map
+- a shallow summary-to-subject branching map
+- a long-form engineering philosophy page
+- a central source and citation index
 - a fusion and nuclear R&D chapter
+- a dedicated Woodruff Engineering project chapter with source limits
 - a combined undergraduate coursework hub for laser micromachining and engineering foresight
 - a hopping-robot internship and experimental-R&D chapter
 - a visual evidence gallery sourced from LinkedIn activity

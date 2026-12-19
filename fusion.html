@@ -116,16 +116,17 @@
             <p class="section-number">05 / Multiphysics</p>
             <h2>Connecting neutron information to engineering models.</h2>
             <p>
-              The third-year summer Woodruff Engineering / Fusion Industry Programme internship
-              explored neutron-irradiation effects on HTS magnet concepts and developed
-              a workflow for transferring neutronics-derived information into MOOSE
-              heat-transfer analysis.
+              The third-year summer Woodruff Engineering / Fusion Industry Programme
+              internship explored how neutron-driven damage and heat generation could
+              feed a magnet thermal-response model.
             </p>
             <p>
-              This work is best understood as a hand-off problem: the value lies in
-              preserving units, assumptions and physical meaning when one model feeds
-              another.
+              The immediate output was a MATLAB pilot using a pseudorandom radiation
+              source, local heat generation and resistance-driven ohmic heating.
+              OpenMC was introduced as the realistic neutron-source path, while MOOSE
+              was identified as a downstream heat-transfer / failure-analysis target.
             </p>
+            <a class="button button-primary" href="./woodruff.html">Open the Woodruff project chapter</a>
           </section>
 
           <section id="next" class="content-section">
@@ -142,7 +143,7 @@
       </div>
     </main>
 
-    <footer><p>Iman Jasni · Fusion &amp; nuclear R&amp;D</p><a href="#top">Back to top ↑</a></footer>
+    <footer><p>Iman Jasni · Fusion &amp; nuclear R&amp;D</p><a href="./sources.html#fusion">Sources &amp; citations</a><a href="#top">Back to top ↑</a></footer>
     <script src="./script.js"></script>
   </body>
 </html>

@@ -7,7 +7,7 @@
     <title>Iman Jasni — R&D Engineer</title>
     <link rel="stylesheet" href="./styles.css">
   </head>
-  <body>
+  <body class="summary-page">
     <header class="site-header">
       <a class="brand" href="./index.html" aria-label="Iman Jasni home">
         <span class="brand-mark">IJ</span>
@@ -32,245 +32,192 @@
 
     <main id="top">
       <section class="hero" aria-labelledby="hero-title">
-        <p class="eyebrow">Graduate R&amp;D Engineer · Fusion Technology</p>
-        <h1 id="hero-title">Engineering understanding at the interface of prediction and experiment.</h1>
-        <p class="hero-copy">
-          I am a mechanical engineer developing a multidisciplinary R&amp;D practice
-          across neutron transport, shielding, activation, experimental measurement,
-          thermal analysis and engineering judgement.
-        </p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#timeline">View the timeline</a>
-          <a class="button button-secondary" href="./skills.html">Explore the skill atlas</a>
+        <div class="hero-main">
+          <p class="eyebrow">Graduate R&amp;D Engineer · Fusion Technology</p>
+          <h1 id="hero-title">Engineering understanding at the interface of prediction and experiment.</h1>
+          <p class="hero-copy">
+            I am a mechanical engineer developing a multidisciplinary R&amp;D practice
+            across neutron transport, shielding, activation, experimental measurement,
+            thermal analysis and engineering judgement.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#timeline">View the timeline</a>
+            <a class="button button-secondary" href="./skills.html">Explore the skill atlas</a>
+          </div>
         </div>
+        <aside class="hero-context" aria-label="Current working context">
+          <p class="context-label">Current working context</p>
+          <dl>
+            <div>
+              <dt>Role</dt>
+              <dd>Graduate R&amp;D Engineer</dd>
+            </div>
+            <div>
+              <dt>Focus</dt>
+              <dd>Fusion shielding, activation and measurement</dd>
+            </div>
+            <div>
+              <dt>Working set</dt>
+              <dd>OpenMC · Python · Linux · HPC · LSC</dd>
+            </div>
+          </dl>
+          <p class="context-note">This page is a working index of evidence, not a finished résumé.</p>
+        </aside>
       </section>
 
       <div class="page-layout">
         <aside class="table-of-contents" aria-label="On this page">
           <p class="toc-label">On this page</p>
-          <a href="#profile">Professional profile</a>
-          <a href="#timeline">Timeline</a>
-          <a href="#tracks">Two tracks</a>
-          <a href="#projects">Project chapters</a>
-          <a href="#north-star">North star</a>
+          <a href="#levels">Three levels</a>
+          <a href="#branches">Choose a branch</a>
+          <a href="#philosophy">Working philosophy</a>
+          <a href="#evidence">Evidence map</a>
         </aside>
 
         <article>
-          <section id="profile" class="content-section">
-            <p class="section-number">01 / Professional profile</p>
-            <h2>Multidisciplinary R&amp;D, grounded in physical reasoning.</h2>
+          <section id="levels" class="content-section">
+            <p class="section-number">01 / How to explore</p>
+            <h2>Start shallow. Follow only the questions you want to open.</h2>
             <p class="lead">
-              My strongest working pattern is to investigate difficult systems by
-              connecting models with experiments, questioning assumptions and
-              translating evidence into defensible engineering decisions.
+              This page is a map, not a full career history. Each branch leads to
+              a subject page, then to individual project pages where the longer
+              argument, evidence and limitations live.
             </p>
-            <p>
-              The core track combines computational prediction, experimental measurement
-              and mechanical engineering. The parallel track includes astronomy,
-              astrophotography, photography and videography — skills that also strengthen
-              observation, visual communication, equipment ownership and public outreach.
-            </p>
-            <div class="feature-grid">
-              <div class="feature-card">
-                <span>Prediction</span>
-                <h3>Neutronics &amp; transport</h3>
-                <p>OpenMC, shielding, reaction rates, activation, energy spectra and HPC workflows.</p>
+            <div class="level-grid" aria-label="Portfolio detail levels">
+              <div class="level-card">
+                <span>Level 1</span>
+                <h3>Map</h3>
+                <p>Read the one-line question and choose a branch.</p>
               </div>
-              <div class="feature-card">
-                <span>Measurement</span>
-                <h3>Experiment &amp; uncertainty</h3>
-                <p>LSC, counting statistics, background, detection limits and uncertainty-aware interpretation.</p>
+              <div class="level-card">
+                <span>Level 2</span>
+                <h3>Subject</h3>
+                <p>See the approach, active questions and links to project pages.</p>
               </div>
-              <div class="feature-card">
-                <span>Engineering</span>
-                <h3>Systems &amp; mechanisms</h3>
-                <p>Mechanical design, thermal analysis, manufacture, testing and physical-system integration.</p>
+              <div class="level-card">
+                <span>Level 3</span>
+                <h3>Project / evidence</h3>
+                <p>Open the long-form account, collapsible detail and source list.</p>
               </div>
             </div>
           </section>
 
-          <section id="timeline" class="content-section">
-            <p class="section-number">02 / Timeline</p>
-            <h2>From undergraduate engineering to fusion R&amp;D.</h2>
-            <div class="timeline">
-              <article class="timeline-card">
-                <p class="timeline-date">2025 — Present</p>
-                <h3>Graduate R&amp;D Engineer, Fusion Technology</h3>
-                <p class="timeline-place">UK Atomic Energy Authority · Culham · Fourth-year summer R&amp;D role · started Sep 2025</p>
-                <p class="timeline-summary">
-                  Neutron shielding, activation, breeder-material analysis, LSC/UQ,
-                  HPC workflows and physical interpretation of computational results.
-                </p>
-                <div class="timeline-tech">
-                  <div><span>Hardware</span><p>Shielding geometries · detectors · breeder-material samples</p></div>
-                  <div><span>Software</span><p>OpenMC · Python · Linux/WSL · Git · Slurm</p></div>
-                  <div><span>Evidence</span><p>Model checks · counting data · uncertainty reasoning</p></div>
-                </div>
-                <details class="timeline-detail">
-                  <summary>Open technical detail</summary>
-                  <p>Current work includes 14.1 MeV shielding comparisons, activation and residence-time reasoning, and developing liquid-scintillation counting into a model-to-measurement workflow.</p>
-                  <a class="evidence-link" href="./fusion.html#role">Open the fusion R&amp;D chapter →</a>
-                </details>
-              </article>
-              <article class="timeline-card">
-                <p class="timeline-date">2024</p>
-                <h3>Woodruff Engineering · Fusion Industry Programme</h3>
-                <p class="timeline-place">Third-year summer internship · HTS magnet and neutronics</p>
-                <p class="timeline-summary">
-                  Investigated neutron-irradiation effects on HTS magnet concepts,
-                  connecting OpenMC neutronics with MOOSE heat-transfer analysis.
-                </p>
-                <div class="timeline-tech">
-                  <div><span>Hardware</span><p>HTS magnet concepts · irradiation environment</p></div>
-                  <div><span>Software</span><p>OpenMC · MOOSE · multiphysics hand-off</p></div>
-                  <div><span>Evidence</span><p>Neutron fields · heat-transfer assumptions · unit checks</p></div>
-                </div>
-                <details class="timeline-detail">
-                  <summary>Open technical detail</summary>
-                  <p>The key challenge was preserving units, assumptions and physical meaning while transferring neutronics-derived information into a heat-transfer model.</p>
-                  <a class="evidence-link" href="./fusion.html#multiphysics">Open the multiphysics evidence →</a>
-                </details>
-              </article>
-              <article class="timeline-card">
-                <p class="timeline-date">2024</p>
-                <h3>Undergraduate coursework · Laser manufacturing &amp; foresight</h3>
-                <p class="timeline-place">The University of Manchester · MEng coursework</p>
-                <p class="timeline-summary">
-                  Combined a laser-micromachining dissertation with an engineering
-                  foresight report on fusion superconductors and technology strategy.
-                </p>
-                <div class="timeline-tech">
-                  <div><span>Hardware</span><p>UV lasers · graphite · SEM · profilometer · magnet concepts</p></div>
-                  <div><span>Software</span><p>Laser controls · image/data analysis · PESTEL · roadmapping</p></div>
-                  <div><span>Evidence</span><p>Characterisation · limits · performance · supply chain</p></div>
-                </div>
-                <details class="timeline-detail">
-                  <summary>Open technical detail</summary>
-                  <p>The coursework pair developed experimental characterisation and strategic technology reasoning. The laser project kept the DLC claim within the evidence; the foresight project compared technical performance with infrastructure, cost and supply-chain constraints.</p>
-                  <a class="evidence-link" href="./coursework.html">Open the combined coursework chapter →</a>
-                </details>
-              </article>
-              <article class="timeline-card">
-                <p class="timeline-date">2023</p>
-                <h3>Space robotics research internship</h3>
-                <p class="timeline-place">The University of Manchester · Second-year summer internship</p>
-                <p class="timeline-summary">
-                  Modelled jumping-robot dynamics, manufactured mechanical demonstrator
-                  components and supported low-gravity drop testing.
-                </p>
-                <div class="timeline-tech">
-                  <div><span>Hardware</span><p>Rack gear · ratchet · springs · high-speed cameras</p></div>
-                  <div><span>Software</span><p>Simscape · Simulink · Tracker</p></div>
-                  <div><span>Evidence</span><p>Velocity stair-step · acceleration data · rig failures</p></div>
-                </div>
-                <details class="timeline-detail">
-                  <summary>Open technical detail</summary>
-                  <p>The project linked a first-principles model to a physical demonstrator and measured clutch dynamics, while keeping efficiency claims within the limited dataset.</p>
-                  <a class="evidence-link" href="./rover.html#evidence">Open the drop-test evidence →</a>
-                </details>
-              </article>
-              <article class="timeline-card">
-                <p class="timeline-date">2022 — 2025</p>
-                <h3>Astronomy society leadership and outreach</h3>
-                <p class="timeline-place">Astronomy society · Chair, inclusion officer and astrophotographer</p>
-                <p class="timeline-summary">
-                  Led observing and imaging activity, managed equipment, wrote SOPs,
-                  trained members and communicated astronomy to public audiences.
-                </p>
-                <div class="timeline-tech">
-                  <div><span>Hardware</span><p>Telescopes · cameras · mounts · observing equipment</p></div>
-                  <div><span>Software</span><p>SIRIL · Deep Sky Stacker · DaVinci Resolve</p></div>
-                  <div><span>Evidence</span><p>Imaging · SOPs · training · public outreach</p></div>
-                </div>
-                <details class="timeline-detail">
-                  <summary>Open technical detail</summary>
-                  <p>The parallel track developed patient observation, equipment ownership, visual processing and the ability to explain complex systems to non-specialists.</p>
-                  <a class="evidence-link" href="./creative.html#gallery">Open the visual practice →</a>
-                </details>
-              </article>
-            </div>
-          </section>
-
-          <section id="tracks" class="content-section">
-            <p class="section-number">03 / Two tracks</p>
-            <h2>Core professional work and parallel creative practice.</h2>
-            <div class="track-grid">
-              <div class="track-card">
-                <p class="track-label">Core / canonical</p>
-                <h3>Engineering, physics and R&amp;D</h3>
-                <p>
-                  Fusion technology, neutronics, nuclear engineering, experiment,
-                  mechanical design, thermal analysis, modelling and uncertainty.
-                </p>
-                <a href="./skills.html#core">View core skill map →</a>
-              </div>
-              <div class="track-card">
-                <p class="track-label">Parallel / tangential</p>
-                <h3>Observation, image-making and outreach</h3>
-                <p>
-                  Astrophotography, photography, videography, astronomy, equipment
-                  operation, visual editing, event management and public communication.
-                </p>
-                <a href="./skills.html#parallel">View parallel skill map →</a>
-              </div>
-            </div>
-          </section>
-
-          <section id="projects" class="content-section">
-            <p class="section-number">04 / Project chapters</p>
-            <h2>Dedicated pages for each major body of work.</h2>
-            <div class="project-grid">
-              <a class="project-card" href="./fusion.html">
-                <span>Current professional work</span>
+          <section id="branches" class="content-section">
+            <p class="section-number">02 / Choose a branch</p>
+            <h2>Each branch has a subject page and a deeper project route.</h2>
+            <div class="branch-grid">
+              <article class="branch-card">
+                <p class="branch-label">Core / current</p>
                 <h3>Fusion &amp; nuclear R&amp;D</h3>
-                <p>OpenMC, shielding, activation, breeder materials, LSC/UQ and HPC.</p>
-              </a>
-              <a class="project-card" href="./coursework.html">
-                <span>Undergraduate coursework · 2024</span>
-                <h3>Laser manufacturing &amp; foresight</h3>
-                <p>Laser micromachining, SEM/profilometry, superconductors, PESTEL and technology roadmapping.</p>
-              </a>
-              <a class="project-card" href="./rover.html">
-                <span>Second-year summer internship · 2023</span>
+                <p>How do prediction, shielding, activation and measurement connect?</p>
+                <a class="branch-primary" href="./fusion.html">Open the subject page →</a>
+                <div class="branch-links">
+                  <a href="./fusion.html#shielding">Shielding</a>
+                  <a href="./fusion.html#activation">Activation</a>
+                  <a href="./fusion.html#measurement">Measurement</a>
+                  <a href="./woodruff.html">Woodruff 2024</a>
+                </div>
+              </article>
+              <article class="branch-card">
+                <p class="branch-label">Core / undergraduate</p>
+                <h3>Coursework projects</h3>
+                <p>How do experiment and technology strategy use the same evidence habits?</p>
+                <a class="branch-primary" href="./coursework.html">Open the subject hub →</a>
+                <div class="branch-links">
+                  <a href="./laser.html">Laser dissertation</a>
+                  <a href="./foresight.html">Foresight report</a>
+                </div>
+              </article>
+              <article class="branch-card">
+                <p class="branch-label">Core / internship</p>
                 <h3>Hopping robot dynamics</h3>
-                <p>Simscape modelling, mechanical demonstrator, low-gravity drop tests and video-based evidence.</p>
-              </a>
-              <a class="project-card" href="./evidence.html">
-                <span>Visual evidence archive</span>
-                <h3>Images, activity and sources</h3>
-                <p>Selected LinkedIn activity media with short interpretations and source links.</p>
-              </a>
-              <a class="project-card" href="./creative.html">
-                <span>Parallel practice</span>
-                <h3>Astrophotography &amp; media</h3>
-                <p>Night-sky imaging, event photography, videography and visual editing.</p>
-              </a>
+                <p>Can a model, mechanism and drop test agree on how landing behaves?</p>
+                <a class="branch-primary" href="./rover.html">Open the project page →</a>
+                <div class="branch-links">
+                  <a href="./rover.html#model">Model</a>
+                  <a href="./rover.html#demonstrator">Demonstrator</a>
+                  <a href="./rover.html#evidence">Evidence</a>
+                </div>
+              </article>
+              <article class="branch-card">
+                <p class="branch-label">Parallel / observation</p>
+                <h3>Image-making &amp; outreach</h3>
+                <p>How do observing, equipment ownership and visual communication transfer?</p>
+                <a class="branch-primary" href="./creative.html">Open the subject page →</a>
+                <div class="branch-links">
+                  <a href="./creative.html#gallery">Selected images</a>
+                  <a href="./astro.html">Astro archive</a>
+                  <a href="./evidence.html">Evidence gallery</a>
+                </div>
+              </article>
             </div>
           </section>
 
-          <section id="north-star" class="content-section">
-            <p class="section-number">05 / North star</p>
-            <h2>Depth in one area. Fluency across the interfaces.</h2>
-            <div class="callout">
-              <p class="callout-title">The working principle</p>
+          <section id="philosophy" class="content-section">
+            <p class="section-number">03 / Working philosophy</p>
+            <h2>Curiosity is welcome; the deeper argument stays one click away.</h2>
+            <div class="philosophy-teaser">
               <p>
-                When a result does not make physical sense, stop, test the assumptions,
-                seek independent evidence and understand the discrepancy.
+                My working pattern is to start with the physical question, keep
+                assumptions visible, compare models with evidence and say where the
+                evidence stops.
               </p>
+              <a class="button button-primary" href="./philosophy.html">Read the full philosophy</a>
             </div>
-            <p>
-              The long-term direction is to become a recognised specialist and integrator
-              in neutron-driven systems, tritium breeding and model validation, while
-              retaining enough mechanical, thermal, experimental and systems fluency
-              to understand the interfaces between disciplines.
-            </p>
+          </section>
+
+          <section id="evidence" class="content-section">
+            <p class="section-number">04 / Evidence map</p>
+            <h2>Use the source map to see what supports each branch.</h2>
+            <div class="evidence-map">
+              <div>
+                <span>Project evidence</span>
+                <h3>Long-form project pages</h3>
+                <p>Method, assumptions, evidence limits and source links live in the subject pages.</p>
+              </div>
+              <div>
+                <span>Capability evidence</span>
+                <h3>Skill atlas</h3>
+                <p>Skills are separated by working, completed and developing evidence levels.</p>
+                <a href="./skills.html">Open the skill atlas →</a>
+              </div>
+              <div>
+                <span>Source index</span>
+                <h3>Citations and originals</h3>
+                <p>A central list of public originals and local evidence records.</p>
+                <a href="./sources.html">Open the source index →</a>
+              </div>
+            </div>
           </section>
         </article>
+
+        <aside class="working-notes" aria-label="Working notes">
+          <p class="toc-label">Working notes</p>
+          <div class="note-block">
+            <p class="note-date">Now</p>
+            <h2>Turning model output into defensible evidence.</h2>
+            <p>Checking assumptions, units, counting statistics and the physical meaning behind a result.</p>
+          </div>
+          <div class="note-block">
+            <p class="note-date">How I work</p>
+            <ul>
+              <li>Start from the physical question.</li>
+              <li>Keep assumptions visible.</li>
+              <li>Compare models with measured evidence.</li>
+              <li>Say where the evidence stops.</li>
+            </ul>
+          </div>
+          <div class="note-block">
+            <p class="note-date">Open question</p>
+            <p>How much can a simulation tell us before an experiment changes the answer?</p>
+          </div>
+        </aside>
       </div>
     </main>
 
     <footer>
       <p>Iman Jasni · Multidisciplinary R&amp;D Engineer</p>
+      <a href="./sources.html">Sources &amp; citations</a>
       <a href="#top">Back to top ↑</a>
     </footer>
 

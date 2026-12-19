@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Iman Jasni's 2024 Woodruff Engineering fusion-magnet simulation internship.">
+    <title>Woodruff Engineering — Iman Jasni</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./index.html" aria-label="Iman Jasni home">
+        <span class="brand-mark">IJ</span><span>Iman Jasni</span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Toggle navigation</span><span aria-hidden="true">☰</span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="./index.html">Summary</a>
+        <a href="./fusion.html">Fusion</a>
+        <a href="./coursework.html">Coursework</a>
+        <a href="./rover.html">Robotics</a>
+        <a href="./evidence.html">Evidence</a>
+        <a href="./astro.html">Astro</a>
+        <a href="./creative.html">Creative</a>
+        <a href="./skills.html">Skill atlas</a>
+        <button id="theme-button" class="theme-button" type="button">Dark mode</button>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero page-hero" aria-labelledby="hero-title">
+        <p class="eyebrow">Woodruff Engineering · Fusion Industry Programme · 2024</p>
+        <h1 id="hero-title">A first model of neutron-driven HTS magnet failure.</h1>
+        <p class="hero-copy">
+          An eight-week undergraduate summer project asking whether neutron
+          irradiation could cause a high-temperature superconducting (HTS)
+          magnet to quench over its designed lifetime.
+        </p>
+        <details class="depth-panel">
+          <summary>Open technical detail · hardware, software and evidence</summary>
+          <div class="depth-grid">
+            <div><span>Hardware</span><p>HTS coil concepts · cryogenic heat transfer · annular geometries</p></div>
+            <div><span>Software</span><p>MATLAB pilot · OpenMC neutron transport · MOOSE pipeline target</p></div>
+            <div><span>Evidence</span><p><a href="#question">question</a> · <a href="#pilot">pilot</a> · <a href="#pipeline">pipeline</a> · <a href="#limits">limits</a></p></div>
+          </div>
+        </details>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#pilot">Read the pilot simulator</a>
+          <a class="button button-secondary" href="https://woodruffeng.com/fusion-energy/" target="_blank" rel="noopener">View Woodruff's fusion page ↗</a>
+          <a class="button button-secondary" href="./superconductors.html">Future superconductors blog ↗</a>
+        </div>
+      </section>
+
+      <div class="page-layout">
+        <aside class="table-of-contents">
+          <p class="toc-label">On this page</p>
+          <a href="#context">Company context</a>
+          <a href="#question">The question</a>
+          <a href="#pilot">MATLAB pilot</a>
+          <a href="#pipeline">Simulation pipeline</a>
+          <a href="#learning">What changed</a>
+          <a href="#limits">Limits</a>
+          <a href="#sources">Sources</a>
+        </aside>
+
+        <article>
+          <section id="context" class="content-section">
+            <p class="section-number">01 / Company context</p>
+            <h2>Where the project sat within Woodruff Engineering.</h2>
+            <p class="lead">
+              Woodruff Engineering designs and builds fusion magnets, power
+              supplies and pulsed-power systems. Its fusion work spans magnetic,
+              inertial and magneto-inertial approaches, with HTS magnet design,
+              electromagnetic simulation and thermal/structural analysis.
+            </p>
+            <p>
+              The internship was an eight-week UKAEA Fusion Industry Programme
+              placement rather than a general-purpose software exercise. The
+              problem was to connect neutron irradiation, accumulated damage,
+              electrical degradation and ohmic heating — then see whether that
+              chain could be represented in a useful magnet model.
+            </p>
+            <p>
+              The placement followed a June 2024 Introduction to Fusion Energy
+              and Plasma Physics course at Princeton Plasma Physics Laboratory,
+              providing a useful foundation before the project moved into HTS
+              magnet and neutron-transport questions.
+            </p>
+            <p>
+              The project was supported by Simon Woodruff, Bill Huang, Sophie
+              Sharpe, Alex Higginbottom and Zhan Yi Chng. Bill Huang had previously
+              worked at Tokamak Energy and has since moved on. His direction helped
+              establish the failure logic and keep the model focused on a plausible
+              engineering hand-off.
+            </p>
+            <div class="callout">
+              <p class="callout-title">Why this fit</p>
+              <p>
+                The project connected my mechanical-engineering foundation with
+                fusion physics, simulation and model hand-off — and introduced
+                OpenMC as a way to represent a realistic neutron source rather than
+                treating radiation as a generic input.
+              </p>
+            </div>
+          </section>
+
+          <section id="question" class="content-section">
+            <p class="section-number">02 / The question</p>
+            <h2>How could irradiation be turned into a useful magnet response?</h2>
+            <p>
+              The original problem was broader than “calculate heat transfer.” It
+              asked whether neutron irradiation could cause an HTS magnet to
+              quench over its designed lifetime. The proposed failure chain was:
+              neutron source → mechanical damage → electrical damage → ohmic
+              heating → quench.
+            </p>
+            <div class="feature-grid">
+              <div class="feature-card"><span>Neutronics</span><h3>Where is the radiation?</h3><p>Represent a neutron source, damage map or heating map in a useful geometry.</p></div>
+              <div class="feature-card"><span>Materials</span><h3>How does response change?</h3><p>Connect irradiation to resistivity increase and local ohmic heating.</p></div>
+              <div class="feature-card"><span>Thermal</span><h3>What happens next?</h3><p>Sum heat sources, solve heat transfer and inspect whether quenching occurs.</p></div>
+            </div>
+          </section>
+
+          <section id="pilot" class="content-section">
+            <p class="section-number">03 / MATLAB pilot simulator</p>
+            <h2>A fast, inspectable prototype before a full physics workflow.</h2>
+            <p>
+              The immediate implementation was a MATLAB pilot. It simulated 2D
+              heat transfer in a cryogenic metal-superconductor model using a
+              uniform radiation source. The pilot combined neutron heating with
+              resistance-driven ohmic heating and produced real-time video playback
+              for inspecting the result.
+            </p>
+            <div class="evidence-grid">
+              <div><span>Geometry</span><h3>2D and planar 3D</h3><p>Used 2D and planar 3D geometries, including annular cases and onion-style layer heat transfer.</p></div>
+              <div><span>Heat sources</span><h3>Neutron + ohmic</h3><p>Combined neutron heating with ohmic heating caused by increasing resistance.</p></div>
+              <div><span>Output</span><h3>Time-domain behavior</h3><p>Generated a 2D heat map, steady-state temperature trend and variable-frame-rate playback.</p></div>
+            </div>
+            <details>
+              <summary>Open the pilot's design logic</summary>
+              <p>
+                The pilot separated the problem into two groups: a neutronics-side
+                source and damage pattern, and a heat-transfer-side response. A
+                uniform radiation source was used to test the architecture. The
+                resulting heat sources were summed, and the heat-transfer response
+                was inspected over time. This was an architecture test, not a
+                validated quench prediction.
+              </p>
+            </details>
+          </section>
+
+          <section id="pipeline" class="content-section">
+            <p class="section-number">04 / Simulation pipeline</p>
+            <h2>OpenMC introduced the neutron-source path; MOOSE was the downstream target.</h2>
+            <p>
+              The broader pipeline was framed as a hand-off: OpenMC would provide
+              a realistic neutron source and damage/heating map from a 3D CAD
+              geometry; MATLAB would translate that information into resistance,
+              ohmic-heating and local heat-source behavior; MOOSE would then
+              determine the total magnet failure response.
+            </p>
+            <div class="meta-list">
+              <p><strong>OpenMC:</strong> a completed Monte Carlo / CGS investigation of neutron transport, cross sections and damage-energy tallies.</p>
+              <p><strong>MATLAB:</strong> used for the immediate pilot, localized heat sources and resistance-driven ohmic heating.</p>
+              <p><strong>MOOSE:</strong> a downstream FEM / MKS heat-transfer and failure-analysis target that remained work in progress.</p>
+              <p><strong>Output:</strong> the longer-term goal was product lifetime against neutron fluence.</p>
+            </div>
+            <div class="callout">
+              <p class="callout-title">A useful distinction</p>
+              <p>
+                The project did not produce a finished OpenMC-to-MOOSE validation
+                chain. It established the architecture, exposed the hand-off
+                problems and built a MATLAB prototype that could be inspected first.
+              </p>
+            </div>
+          </section>
+
+          <section id="learning" class="content-section">
+            <p class="section-number">05 / What changed</p>
+            <h2>The internship started my journey into neutrons and fusion systems.</h2>
+            <p>
+              The most important outcome was conceptual rather than a finished
+              prediction. I learned to ask how a neutron field becomes a material
+              response, how that response becomes heat, and how heat changes the
+              operating state of a superconducting magnet.
+            </p>
+            <p>
+              It also introduced the practical problem of model hand-off:
+              preserving geometry, units, source definitions and physical meaning
+              while moving information between tools. That became the bridge into
+              later fusion work in neutronics, shielding, activation and
+              model-to-measurement reasoning.
+            </p>
+          </section>
+
+          <section id="limits" class="content-section">
+            <p class="section-number">06 / Evidence limits</p>
+            <h2>Prototype evidence, not a validated lifetime claim.</h2>
+            <p>
+              The pilot used a uniform radiation input, not a complete validated
+              neutron field. It was a way to test the simulation architecture and
+              heat-transfer behavior before a full OpenMC/MOOSE workflow was
+              available.
+            </p>
+            <details>
+              <summary>Open the limits</summary>
+              <p>
+                The work did not establish a validated HTS degradation curve,
+                quench threshold or product lifetime. The later aim was to add
+                realistic neutron damage, thermal conductivity and geometry-aware
+                boundary conditions, then compare the result with experimental or
+                manufacturer evidence. The project should therefore be presented
+                as an introduction to the problem and a prototype architecture,
+                not as a completed magnet-lifetime study.
+              </p>
+            </details>
+          </section>
+
+          <section id="sources" class="content-section">
+            <p class="section-number">07 / Sources</p>
+            <h2>Company context and project evidence.</h2>
+            <ol class="citation-list">
+              <li><strong>[1] Woodruff Engineering.</strong> <a href="https://woodruffeng.com/fusion-energy/" target="_blank" rel="noopener">Official fusion-energy page ↗</a> — magnets, power supplies, HTS design and fusion-system context.</li>
+              <li><strong>[2] Woodruff Engineering.</strong> <a href="https://woodruffeng.com/overview/" target="_blank" rel="noopener">Official company overview ↗</a> — engineering team, sectors and in-house simulation/manufacturing context.</li>
+              <li><strong>[3] Bill Huang's LinkedIn career record.</strong> <a href="./sources.html#woodruff">Woodruff source record</a> — prior Tokamak Energy context and career direction supplied by the portfolio owner.</li>
+              <li><strong>[4] Local research notes.</strong> <a href="./sources.html#woodruff">Woodruff source record</a> — MATLAB pilot, OpenMC/MOOSE pipeline and internship questions.</li>
+              <li><strong>[5] Iliffe et al. (2023).</strong> <a href="https://doi.org/10.1557/s43577-022-00473-5" target="_blank" rel="noopener">In situ irradiation of REBa₂Cu₃O₇−δ coated conductors ↗</a> — source for irradiation effects on HTS superconducting performance.</li>
+              <li><strong>[6] Chen et al. (2019).</strong> <a href="https://doi.org/10.1016/j.nimb.2019.07.011" target="_blank" rel="noopener">Calculation and verification of neutron irradiation damage ↗</a> — source for differential-cross-section and damage-energy reasoning.</li>
+              <li><strong>[7] Morgan (1979).</strong> <a href="https://www.osti.gov/biblio/5189405" target="_blank" rel="noopener">Cu(n,xn) and Cu(n,xγ) cross sections ↗</a> — OpenMC cold-start reference used in the presentation.</li>
+              <li><strong>[8] Local DPA in OpenMC deck.</strong> <a href="./sources.html#woodruff">Woodruff source record</a> — damage-energy tally, mesh/energy filters and DPA conversion notes.</li>
+              <li><strong>[9] PPPL course certificate.</strong> <a href="./sources.html#woodruff">Woodruff source record</a> — 2024 Introduction to Fusion Energy and Plasma Physics course completion.</li>
+            </ol>
+          </section>
+        </article>
+      </div>
+    </main>
+
+    <footer>
+      <p>Iman Jasni · Woodruff Engineering project</p>
+      <a href="./sources.html#woodruff">Sources &amp; citations</a>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+    <script src="./script.js"></script>
+  </body>
+</html>
