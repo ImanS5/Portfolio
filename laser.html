@@ -28,9 +28,9 @@
         <details class="depth-panel">
           <summary>Open technical detail · hardware, software and evidence</summary>
           <div class="depth-grid">
-            <div><span>Hardware</span><p>UV lasers · graphite · SEM · optical profilometer · UV-Vis</p></div>
-            <div><span>Software</span><p>Laser controls · image/data analysis · experiment logs</p></div>
-            <div><span>Evidence</span><p><a href="#comparison">pulse comparison</a> · <a href="#characterisation">characterisation</a> · <a href="#limits">limits</a></p></div>
+            <div><span>Hardware</span><p>Edgewave 100 W 355 nm picosecond laser · VLASE 355 nm nanosecond marker · galvo/z-axis controls · signal generator · oscilloscope · Analytik Jena SPECORD 250 UV-Vis · Hitachi S-3400N SEM · PolyTec TopMap Micro.View · optical microscope</p></div>
+            <div><span>Software</span><p>Laser control terminal/software · WinASPECT · Excel power/fluence calculations and plots · instrument and image analysis · experiment logs</p></div>
+            <div><span>Evidence</span><p><a href="#equipment">equipment</a> · <a href="#equipment-gallery">equipment gallery</a> · <a href="#comparison">pulse comparison</a> · <a href="#characterisation">characterisation</a> · <a href="#sem-evidence">SEM evidence</a> · <a href="#profilometer-evidence">profilometer evidence</a> · <a href="#microscope-evidence">microscope evidence</a> · <a href="#skills">skills</a> · <a href="#limits">limits</a></p></div>
           </div>
         </details>
       </section>
@@ -38,7 +38,7 @@
       <div class="page-layout">
         <aside class="table-of-contents">
           <p class="toc-label">On this page</p>
-          <a href="#problem">Problem</a><a href="#method">Method</a><a href="#comparison">Comparison</a><a href="#characterisation">Characterisation</a><a href="#limits">Evidence limits</a><a href="#learning">Learning</a>
+          <a href="#problem">Problem</a><a href="#method">Method</a><a href="#comparison">Comparison</a><a href="#equipment">Equipment</a><a href="#equipment-gallery">Equipment gallery</a><a href="#characterisation">Characterisation</a><a href="#sem-evidence">SEM evidence</a><a href="#profilometer-evidence">Profilometer evidence</a><a href="#microscope-evidence">Microscope evidence</a><a href="#skills">Skills</a><a href="#limits">Evidence limits</a><a href="#learning">Learning</a>
         </aside>
 
         <article>
@@ -90,13 +90,115 @@
             </div>
           </section>
 
-          <section id="characterisation" class="content-section">
-            <p class="section-number">04 / Characterisation</p>
-            <h2>Using multiple instruments to investigate the result.</h2>
+          <section id="equipment" class="content-section">
+            <p class="section-number">04 / Technical toolkit</p>
+            <h2>Equipment and software used in the dissertation.</h2>
+            <p>
+              The programme combined laser processing, optical control, atmosphere
+              management and multiple characterisation routes. The exact tools below
+              are the equipment used to generate and interpret the reported evidence.
+            </p>
             <div class="feature-grid">
-              <div class="feature-card"><span>SEM</span><h3>Hitachi S-3400N</h3><p>Investigated kerfs, cracking, deposited carbon, micro/nanospheres and sub-micron periodic features.</p></div>
-              <div class="feature-card"><span>Profilometry</span><h3>PolyTec TopMap</h3><p>Measured and inspected machined geometry and surface profiles.</p></div>
-              <div class="feature-card"><span>UV-Vis</span><h3>Optical transmittance</h3><p>Verified that the glass-slide arrangement transmitted enough 355 nm light for the experiment.</p></div>
+              <div class="feature-card"><span>Laser processing</span><h3>Edgewave 100 W UV</h3><p>355 nm picosecond laser used for drilling, cutting and surface-texturing experiments. The report used a 14 W drilling setting at 398.6 kHz.</p></div>
+              <div class="feature-card"><span>Laser comparison</span><h3>VLASE 355 nm marker</h3><p>355 nm nanosecond marker laser; validated specification: 3 W maximum average power, 8 ns pulse duration and 20-80 kHz operation.</p></div>
+              <div class="feature-card"><span>Beam control</span><h3>Galvo, rail &amp; optics</h3><p>Fixed galvo mirror for x/y scanning, linear z-axis rail, 214 mm UV lens, workpiece mount, camera and fume extractor.</p></div>
+              <div class="feature-card"><span>Trigger control</span><h3>Signal generator &amp; oscilloscope</h3><p>Manual trigger setup used to tune exposure time while the laser was controlled through its terminal/software.</p></div>
+              <div class="feature-card"><span>Atmosphere</span><h3>Glass-slide setup</h3><p>Glass slide used as the available compromise to limit atmospheric contamination during machining.</p></div>
+              <div class="feature-card"><span>Optical verification</span><h3>Analytik Jena SPECORD 250</h3><p>UV-Vis spectrometer identified by the supplied native file as SPECORD 250 - 222P126. The scan records 300-1100 nm; manufacturer data support a 190-1100 nm instrument range.</p></div>
+              <div class="feature-card"><span>Nanostructure imaging</span><h3>Hitachi S-3400N SEM</h3><p>Variable-pressure SEM used in secondary-electron and backscatter-electron modes. Validated capability: 5x-300,000x magnification and approximately 3 nm resolution.</p></div>
+              <div class="feature-card"><span>Topography</span><h3>PolyTec TopMap Micro.View</h3><p>Coherence-scanning optical profiler used for hole depths, cut profiles and topological maps. Manufacturer data specify sub-nanometre vertical resolution.</p></div>
+              <div class="feature-card"><span>Visual inspection</span><h3>Keyence optical microscope</h3><p>Used to inspect parameter arrays, compare pass counts and document the laser setup and machined surfaces.</p></div>
+              <div class="feature-card"><span>Data &amp; plotting</span><h3>Microsoft Excel</h3><p>Used to calculate peak power, intensity and fluence and to produce the power/fluence comparison plots.</p></div>
+              <div class="feature-card"><span>Workpiece</span><h3>Flexible graphite foil</h3><p>0.5 mm graphite workpiece selected for its UV absorption and relevance to micro electrospray components.</p></div>
+              <div class="feature-card"><span>Experiment record</span><h3>Logs &amp; Gantt plan</h3><p>Parameter tables, repeat-run records, Gantt-chart planning and experiment logs supported traceable iteration.</p></div>
+            </div>
+            <div class="callout">
+              <p class="callout-title">Specification cross-check</p>
+              <p>
+                Machine specifications were checked against
+                <a href="https://edge-wave.de/wp-content/uploads/2024/10/PX-Serie.pdf" target="_blank" rel="noopener">Edgewave's PX-series data</a>,
+                <a href="https://laserlines.co.uk/wp-content/uploads/2018/07/DS-VLASESeries-ENA4-1.pdf" target="_blank" rel="noopener">the VLASE series data sheet</a>,
+                <a href="https://analytik-jena.de/import/assets/12561109_TechData_SPECORD_PLUS_Series_en.pdf" target="_blank" rel="noopener">Analytik Jena's SPECORD technical data</a>,
+                <a href="https://www.hitachi-hightech.com/global/products/microscopes/sem/" target="_blank" rel="noopener">Hitachi's SEM range</a>,
+                and <a href="https://www.polytec.com/en/surface-metrology/optical-profilometers/microscope-based-surface-profiler/micro-view" target="_blank" rel="noopener">Polytec's Micro.View specification</a>.
+              </p>
+            </div>
+          </section>
+
+          <section id="equipment-gallery" class="content-section">
+            <p class="section-number">05 / Equipment gallery</p>
+            <h2>A concise view of the machines behind the evidence.</h2>
+            <p>
+              These photographs show the physical laboratory environment and
+              the principal instruments used across the project. They provide
+              context for the technical toolkit, without repeating the detailed
+              measurement evidence in the later sections.
+            </p>
+
+            <div class="gallery equipment-gallery">
+              <figure>
+                <img src="./assets/laser-gallery-edgewave.jpg" alt="Edgewave laser processing setup with enclosure and beam-control hardware" loading="lazy">
+                <figcaption><strong>Edgewave laser setup.</strong> The enclosed processing station, beam-control hardware and work area used for machining.</figcaption>
+              </figure>
+              <figure>
+                <img src="./assets/laser-gallery-keyence.jpg" alt="Keyence optical microscope and control monitor" loading="lazy">
+                <figcaption><strong>Keyence optical microscope.</strong> The microscope and control monitor used to inspect parameter arrays and machined features.</figcaption>
+              </figure>
+              <figure>
+                <img src="./assets/laser-gallery-profilometer.jpg" alt="PolyTec TopMap optical profilometer and blue instrument housing" loading="lazy">
+                <figcaption><strong>PolyTec TopMap Micro.View.</strong> The optical profilometer used for 2D/3D topography and cross-section measurements.</figcaption>
+              </figure>
+              <figure>
+                <img src="./assets/laser-gallery-sem.jpg" alt="Hitachi S-3400N scanning electron microscope and control workstation" loading="lazy">
+                <figcaption><strong>Hitachi S-3400N SEM.</strong> The variable-pressure SEM, chamber and workstation used for surface morphology analysis.</figcaption>
+              </figure>
+              <figure>
+                <img src="./assets/laser-gallery-optical-microscope.jpg" alt="Optical microscope used for visual inspection" loading="lazy">
+                <figcaption><strong>Optical microscope.</strong> A separate visual-inspection station used to compare machined surfaces and experimental arrays.</figcaption>
+              </figure>
+              <figure>
+                <img src="./assets/laser-gallery-specord.jpg" alt="Analytik Jena SPECORD 250 UV-Vis spectrometer" loading="lazy">
+                <figcaption><strong>Analytik Jena SPECORD 250.</strong> The UV-Vis spectrometer used to verify glass-slide transmittance at 355 nm.</figcaption>
+              </figure>
+            </div>
+            <div class="callout">
+              <p class="callout-title">Why the gallery matters</p>
+              <p>
+                The photographs make the project’s equipment ownership visible:
+                laser processing, optical inspection, surface profiling,
+                electron microscopy and UV-Vis verification were separate
+                instruments with different setup requirements. This also shows
+                the practical skill of moving between laboratory systems and
+                documenting each one consistently.
+              </p>
+            </div>
+          </section>
+
+          <section id="characterisation" class="content-section">
+            <p class="section-number">06 / Characterisation</p>
+            <h2>Using multiple instruments to investigate the result.</h2>
+            <p>
+              The characterisation route was deliberately cross-instrument:
+              UV-Vis verified the glass-slide transmission, the profilometer measured
+              geometry, and the SEM resolved the smaller surface features.
+            </p>
+            <div class="feature-grid">
+              <div class="feature-card"><span>UV-Vis</span><h3>355 nm transmission</h3><p>The supplied CSV and JCAMP-DX exports give 87.052292%T and 87.051968%T at 355 nm respectively, agreeing within 0.00033 percentage points.</p></div>
+              <div class="feature-card"><span>Profilometry</span><h3>Geometry &amp; depth</h3><p>Measured hole depths, kerf profiles and topological maps; the report's setup used 98 nm vertical and under-200 nm lateral resolution.</p></div>
+              <div class="feature-card"><span>SEM</span><h3>Surface morphology</h3><p>Investigated kerfs, cracking, deposited carbon, micro/nanospheres and sub-micron periodic features in secondary-electron and BSE modes.</p></div>
+            </div>
+            <div class="callout">
+              <p class="callout-title">Data context</p>
+              <p>
+                <strong>glass slide.csv</strong> and <strong>glass slide.dx</strong>
+                give 87.052292%T and 87.051968%T at 355 nm respectively,
+                agreeing within 0.00033 percentage points.
+                <strong>glasslide.dat</strong> identifies the SPECORD 250 - 222P126
+                instrument and the 300-1100 nm scan. A separate
+                <strong>Transmission glass slide.csv</strong> contains 0.054060 A
+                at 355 nm but lacks the metadata needed to prove that it is an
+                identical replicate, so it is not used to replace the agreed %T result.
+              </p>
             </div>
             <p>
               LIPSS-like periodic features appeared in several operations. The
@@ -106,8 +208,188 @@
             </p>
           </section>
 
+          <section id="sem-evidence" class="content-section">
+            <p class="section-number">07 / SEM evidence</p>
+            <h2>SEM competence: choosing the view, detector and scale.</h2>
+            <p>
+              The SEM work shows more than a catalogue of microscope images. It
+              demonstrates deliberate detector selection, scale control, region-of-
+              interest navigation and composition — the same visual judgement used
+              when composing a photograph, but applied to a scientific question.
+            </p>
+
+            <div class="gallery">
+              <figure>
+                <img src="./assets/laser-sem-se.jpg" alt="Secondary-electron SEM view of a laser-cut kerf showing surface morphology" loading="lazy">
+                <figcaption><strong>Secondary electron · 3 kV · 2.50k magnification.</strong> Surface morphology and fine texture at the kerf.</figcaption>
+              </figure>
+              <figure>
+                <img src="./assets/laser-sem-bse.jpg" alt="Backscatter-electron SEM view of the same laser-cut kerf" loading="lazy">
+                <figcaption><strong>Backscatter electron · 10 kV · 2.50k magnification.</strong> The same region viewed for compositional contrast.</figcaption>
+              </figure>
+            </div>
+            <p class="gallery-note">
+              Using SE and BSE on the same region shows a deliberate change in
+              imaging mode: one view emphasises topography, while the other adds
+              contrast that can help distinguish material or phase differences.
+            </p>
+
+            <figure class="media-stage">
+              <img src="./assets/laser-sem-microlens-tilted.jpg" alt="Tilted secondary-electron SEM image of a glass microlens and fractured graphite surface" loading="lazy">
+              <figcaption><strong>Tilted SE view · 5 kV · 42x.</strong> A low-magnification composition chosen to reveal the microlens, fracture edge and surrounding surface in one frame.</figcaption>
+            </figure>
+            <p class="image-note">
+              This is an intentionally composed scientific image: the tilt gives
+              depth, the low magnification preserves context, and the framing
+              keeps the microlens, fracture and deposited material readable.
+            </p>
+
+            <div class="gallery">
+              <figure>
+                <img src="./assets/laser-sem-lipss-hole.jpg" alt="High-magnification SEM image of periodic laser-induced surface features" loading="lazy">
+                <figcaption><strong>SE · 3 kV · 15k magnification.</strong> High-resolution surface study of periodic features near a drilled hole.</figcaption>
+              </figure>
+              <figure>
+                <img src="./assets/laser-sem-lipss-vlase.jpg" alt="High-magnification SEM image of nanosecond-laser surface texturing" loading="lazy">
+                <figcaption><strong>SE · 3 kV · 7.50k magnification.</strong> A focused region selected to show the VLASE surface-texture morphology.</figcaption>
+              </figure>
+            </div>
+            <div class="callout">
+              <p class="callout-title">What this demonstrates</p>
+              <p>
+                The evidence combines instrument competence with visual judgement:
+                selecting SE or BSE, changing accelerating voltage and magnification,
+                moving from overview to region of interest, and framing the final
+                image so that the scientific feature remains clear. It also shows
+                restraint: the images support surface morphology and texture, but
+                they are not used to claim a proven graphite-to-DLC phase change.
+              </p>
+            </div>
+          </section>
+
+          <section id="profilometer-evidence" class="content-section">
+            <p class="section-number">08 / Profilometer evidence</p>
+            <h2>Profilometry: from feature depth to array-scale interpretation.</h2>
+            <p>
+              The profilometer images demonstrate an experimental workflow rather
+              than a single pretty map: choose the objective and field of view,
+              set a profile or threshold, inspect the 2D/3D result, then move from
+              one feature to the wider array.
+            </p>
+
+            <div class="gallery">
+              <figure>
+                <img src="./assets/laser-profilometer-hole.jpg" alt="Topographic map and profile of a laser-drilled hole" loading="lazy">
+                <figcaption><strong>Hole depth and profile.</strong> A 2D height map with a cross-section used to inspect drilling depth and symmetry.</figcaption>
+              </figure>
+              <figure>
+                <img src="./assets/laser-profilometer-cut-3d.jpg" alt="Three-dimensional profilometer view of a laser cut" loading="lazy">
+                <figcaption><strong>3D cut geometry.</strong> A perspective view used to understand the kerf, surrounding surface and profile together.</figcaption>
+              </figure>
+            </div>
+            <p class="gallery-note">
+              The pair shows two complementary visualisations: the height map
+              supports direct measurement, while the 3D view makes the geometry
+              easier to interpret and communicate.
+            </p>
+
+            <figure class="media-stage">
+              <img src="./assets/laser-profilometer-w-profile.jpg" alt="Colour profilometer map of a W-shaped cut profile" loading="lazy">
+              <figcaption><strong>W-shaped kerf profile.</strong> Colour mapping and a cross-section reveal the non-uniform cut geometry that a conventional 2D photograph would miss.</figcaption>
+            </figure>
+            <p class="image-note">
+              The colour scale separates height information from the surrounding
+              surface. The cross-section then gives evidence for discussing the
+              shape and repeatability of the kerf.
+            </p>
+
+            <figure class="media-stage media-stage-wide">
+              <img src="./assets/laser-profilometer-array.jpg" alt="Profilometer overview of a five-by-five laser machining array" loading="lazy">
+              <figcaption><strong>Array-scale overview.</strong> A wide field of view used to assess uniformity, missed cuts and parameter-dependent variation across the experiment.</figcaption>
+            </figure>
+            <div class="callout">
+              <p class="callout-title">What this demonstrates</p>
+              <p>
+                Profilometry competence is shown through measurement setup,
+                objective/field-of-view selection, profile placement and the
+                ability to move between feature-level and array-level evidence.
+                The visual treatment also overlaps with photography: colour,
+                contrast, depth, framing and hierarchy are used to make a complex
+                scientific result readable.
+              </p>
+            </div>
+          </section>
+
+          <section id="microscope-evidence" class="content-section">
+            <p class="section-number">09 / Keyence microscope evidence</p>
+            <h2>Optical microscopy: documenting the process and comparing outcomes.</h2>
+            <p>
+              The Keyence microscope images are evidence of an experimental
+              documentation workflow: record the setup, compare parameter arrays,
+              inspect the surface at a useful scale, and preserve a clear visual
+              trail from one test to the next.
+            </p>
+
+            <div class="gallery">
+              <figure>
+                <img src="./assets/laser-keyence-cut-array.jpg" alt="Keyence microscope overview of a laser-cut parameter array" loading="lazy">
+                <figcaption><strong>Array overview.</strong> A wide composition used to compare cut consistency and identify the most useful region for closer inspection.</figcaption>
+              </figure>
+              <figure>
+                <img src="./assets/laser-keyence-signal-gen.jpg" alt="Keyence microscope image of a signal-generator drilling setup" loading="lazy">
+                <figcaption><strong>Process documentation.</strong> The signal-generator drilling setup recorded so that the experiment can be traced and repeated.</figcaption>
+              </figure>
+            </div>
+
+            <div class="gallery">
+              <figure>
+                <img src="./assets/laser-keyence-vlase-1000.jpg" alt="Keyence microscope image of VLASE cuts after 1000 passes" loading="lazy">
+                <figcaption><strong>VLASE · 1000 passes.</strong> A direct visual comparison of the cut outcome after a long pass count.</figcaption>
+              </figure>
+              <figure>
+                <img src="./assets/laser-keyence-texturing.jpg" alt="Keyence microscope image of Edgewave surface texturing under glass" loading="lazy">
+                <figcaption><strong>Edgewave · under-glass texturing.</strong> A narrow, vertically framed view that preserves the texture and parameter progression.</figcaption>
+              </figure>
+            </div>
+            <div class="callout">
+              <p class="callout-title">What this demonstrates</p>
+              <p>
+                The images show scale-aware documentation, parameter comparison,
+                process traceability and the ability to choose a composition that
+                preserves context. The overlap with creative photography is clear:
+                crop, framing, contrast, subject hierarchy and consistency across
+                a visual series are used to make experimental evidence understandable.
+              </p>
+            </div>
+          </section>
+
+          <section id="skills" class="content-section">
+            <p class="section-number">10 / Skills demonstrated</p>
+            <h2>From experimental planning to defensible interpretation.</h2>
+            <p>
+              The dissertation demonstrates more than machine operation. It shows
+              an engineering workflow that connects design constraints, experiment
+              planning, data acquisition, interpretation and clear communication.
+            </p>
+            <div class="evidence-grid">
+              <div><span>Research</span><h3>Literature review &amp; context</h3><p>Built a technology tree, reviewed electrospray manufacturing literature and assessed the industrial and business case.</p></div>
+              <div><span>Design</span><h3>Concept generation &amp; DFM</h3><p>Developed planar, orthogonal and twin-hole emitter concepts, then adapted them to fixed galvo optics and beam divergence.</p></div>
+              <div><span>Experiment design</span><h3>Progressive test programme</h3><p>Built an Apollo-style progression from drilling to cutting, surface texturing and the final phase-change study.</p></div>
+              <div><span>Process control</span><h3>Parameter selection</h3><p>Tuned power, scanning speed, frequency, passes and exposure time against the required machining operation.</p></div>
+              <div><span>Apparatus</span><h3>Setup &amp; troubleshooting</h3><p>Configured the laser, galvo, z-axis, trigger, oscilloscope, fume extraction and glass-slide compromise.</p></div>
+              <div><span>Safety</span><h3>Risk assessment</h3><p>Identified laser, fume, hot-debris, glass-fracture, access and electrical hazards and applied controls.</p></div>
+              <div><span>Analysis</span><h3>Quantitative data handling</h3><p>Calculated peak power, intensity and fluence; compared repeat runs; assessed variance, outliers and measurement limits.</p></div>
+              <div><span>Characterisation</span><h3>Cross-instrument interpretation</h3><p>Integrated SEM, profilometer, optical-microscope and UV-Vis evidence rather than relying on one instrument.</p></div>
+              <div><span>SEM imaging</span><h3>Detector &amp; composition control</h3><p>Selected SE/BSE modes, magnification and tilt, navigated from overview to region of interest, and composed readable scientific images.</p></div>
+              <div><span>Profilometry</span><h3>Topography &amp; measurement control</h3><p>Selected field of view and profile placement, interpreted 2D/3D data and moved between feature and array scale.</p></div>
+              <div><span>Optical microscopy</span><h3>Process &amp; parameter documentation</h3><p>Recorded setup, compared pass-count arrays and composed consistent visual evidence across experiments.</p></div>
+              <div><span>Judgement</span><h3>Evidence-limited claims</h3><p>Separated demonstrated machining and surface texturing from inconclusive DLC phase-change claims.</p></div>
+              <div><span>Communication</span><h3>Technical writing &amp; planning</h3><p>Produced a structured report, reviewed drafts, presented findings, maintained a Gantt plan and communicated constraints clearly.</p></div>
+            </div>
+          </section>
+
           <section id="limits" class="content-section">
-            <p class="section-number">05 / Evidence limits</p>
+            <p class="section-number">11 / Evidence limits</p>
             <h2>Keeping the strongest claim within the evidence.</h2>
             <p>
               Attempts to produce diamond-like carbon (DLC) remained inconclusive.
@@ -125,7 +407,7 @@
           </section>
 
           <section id="learning" class="content-section">
-            <p class="section-number">06 / What the project demonstrates</p>
+            <p class="section-number">12 / What the project demonstrates</p>
             <h2>Experimental ownership, adaptation and restraint.</h2>
             <p>
               The durable evidence is a constrained experimental programme:

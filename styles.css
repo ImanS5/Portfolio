@@ -556,6 +556,11 @@ h1 {
   object-fit: cover;
 }
 
+.equipment-gallery img {
+  object-fit: contain;
+  background: var(--surface);
+}
+
 .gallery figcaption {
   padding: 0.75rem 1rem;
   color: var(--muted);
