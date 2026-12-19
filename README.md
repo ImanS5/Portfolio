@@ -7,8 +7,7 @@ The site now has:
 
 - a summary and timeline
 - a fusion and nuclear R&D chapter
-- a laser micromachining dissertation chapter
-- an engineering foresight chapter
+- a combined undergraduate coursework hub for laser micromachining and engineering foresight
 - a hopping-robot internship and experimental-R&D chapter
 - a visual evidence gallery sourced from LinkedIn activity
 - a target-first astrophotography archive with a reusable capture template
