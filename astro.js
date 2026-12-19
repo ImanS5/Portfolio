@@ -25,6 +25,7 @@ function valueOrPending(value) {
 function renderCapture(capture) {
   const date = formatDate(capture.date);
   const pending = valueOrPending(capture.system) === "Details pending";
+  const iteration = capture.iteration ? ` · Iteration ${capture.iteration}` : "";
   return `
     <article class="astro-capture">
       <figure>
@@ -32,7 +33,7 @@ function renderCapture(capture) {
         <figcaption><time datetime="${capture.date}">${date}</time></figcaption>
       </figure>
       <div class="astro-capture-body">
-        <p class="astro-capture-label">${pending ? "Equipment details pending" : capture.system}</p>
+        <p class="astro-capture-label">${pending ? "Equipment details pending" : capture.system}${iteration}</p>
         <dl class="astro-meta">
           <div><dt>Telescope / lens</dt><dd>${valueOrPending(capture.telescope)}</dd></div>
           <div><dt>Camera</dt><dd>${valueOrPending(capture.camera)}</dd></div>
@@ -55,7 +56,7 @@ if (astroContainer) {
         <p>${target.captures.length} ${target.captures.length === 1 ? "capture" : "captures"} in the archive</p>
       </header>
       <div class="astro-captures">
-        ${target.captures.map(renderCapture).join("")}
+        ${target.captures.slice().sort((a, b) => a.date.localeCompare(b.date)).map(renderCapture).join("")}
       </div>
     </section>
   `).join("");

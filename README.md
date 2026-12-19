@@ -44,8 +44,9 @@ repository.
 ## Add an astrophotography capture
 
 Open `astro-data.js` and copy one existing capture object into the correct
-target's `captures` array. Update the date, image path, telescope/lens, camera,
-mount, exposure, processing and notes. The archive layout is rendered by
+target's `captures` array. Update the date, image path, iteration,
+telescope/lens, camera, mount, exposure, processing and notes. The archive
+layout is rendered by
 `astro.js`, so no HTML changes are needed for each new image.
 
 ## Important GitHub Pages limit
