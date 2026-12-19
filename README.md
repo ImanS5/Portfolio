@@ -10,6 +10,7 @@ The site now has:
 - a laser micromachining dissertation chapter
 - an engineering foresight chapter
 - a hopping-robot internship and experimental-R&D chapter
+- a visual evidence gallery sourced from LinkedIn activity
 - a creative/astrophotography chapter
 - a comprehensive skill atlas
 
