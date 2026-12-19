@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Hopping robot landing dynamics internship and experimental research by Iman Jasni.">
+    <title>Hopping Robot Dynamics — Iman Jasni</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./index.html" aria-label="Iman Jasni home">
+        <span class="brand-mark">IJ</span><span>Iman Jasni</span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Toggle navigation</span><span aria-hidden="true">☰</span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="./index.html">Summary</a>
+        <a href="./fusion.html">Fusion</a>
+        <a href="./laser.html">Experimental R&amp;D</a>
+        <a href="./foresight.html">Foresight</a>
+        <a href="./rover.html">Robotics</a>
+        <a href="./evidence.html">Evidence</a>
+        <a href="./astro.html">Astro</a>
+        <a href="./creative.html">Creative</a>
+        <a href="./skills.html">Skill atlas</a>
+        <button id="theme-button" class="theme-button" type="button">Dark mode</button>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero page-hero" aria-labelledby="hero-title">
+        <p class="eyebrow">Summer internship · 2023 · The University of Manchester</p>
+        <h1 id="hero-title">Landing dynamics for a jumping robot</h1>
+        <p class="hero-copy">
+          A three-month research internship investigating how a hopping robot
+          could recover and retain energy during landing — from Simscape modelling
+          to a physical demonstrator and low-gravity drop tests.
+        </p>
+        <details class="depth-panel">
+          <summary>Open technical detail · hardware, software and evidence</summary>
+          <div class="depth-grid">
+            <div><span>Hardware</span><p>Rack gear · ratchet · compression springs · slide rig · cameras</p></div>
+            <div><span>Software</span><p>Simscape · Simulink · Tracker · data plotting</p></div>
+            <div><span>Evidence</span><p><a href="#model">model</a> · <a href="#demonstrator">demonstrator</a> · <a href="#evidence">drop-test data</a></p></div>
+          </div>
+        </details>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://www.linkedin.com/in/iman-syahmi-jasni/overlay/Position/2196851253/treasury/?profileId=ACoAACaBHlIBvE6deHgpHr228iF163K2zogDF4Y" target="_blank" rel="noopener">View the LinkedIn report</a>
+          <a class="button button-secondary" href="#evidence">View the evidence</a>
+        </div>
+      </section>
+
+      <div class="page-layout">
+        <aside class="table-of-contents">
+          <p class="toc-label">On this page</p>
+          <a href="#overview">Overview</a>
+          <a href="#problem">The problem</a>
+          <a href="#model">Model</a>
+          <a href="#demonstrator">Demonstrator</a>
+          <a href="#tests">Drop tests</a>
+          <a href="#evidence">Evidence</a>
+          <a href="#learning">Learning</a>
+        </aside>
+
+        <article>
+          <section id="overview" class="content-section">
+            <p class="section-number">01 / Project overview</p>
+            <h2>Can the landing phase become a useful energy-recovery stage?</h2>
+            <p class="lead">
+              The project asked whether a robot that hops once could be converted
+              into a robot that jumps repeatedly by capturing impact energy during
+              landing instead of losing it to rebound and friction.
+            </p>
+            <div class="meta-list">
+              <p><strong>Context:</strong> Novel locomotion for planetary and lunar exploration</p>
+              <p><strong>Period:</strong> June–August 2023 · 3 months · Hybrid</p>
+              <p><strong>Methods:</strong> Simscape / Simulink, mechanical design, manufacture, high-speed video and Tracker</p>
+              <p><strong>Output:</strong> Technical report, dynamic simulation, physical demonstrator and experimental data</p>
+            </div>
+          </section>
+
+          <section id="problem" class="content-section">
+            <p class="section-number">02 / The problem</p>
+            <h2>Wheeled rovers struggle when terrain becomes extreme.</h2>
+            <p>
+              Wheeled surface exploration is vulnerable to regolith wear and becomes
+              impractical on rough, low-gravity terrain. A jumping robot can travel
+              point-to-point above the surface, touching down only for take-off and
+              landing — but a reliable landing mechanism must absorb impact without
+              immediately rebounding.
+            </p>
+            <div class="feature-grid">
+              <div class="feature-card">
+                <span>Motivation</span>
+                <h3>Planetary locomotion</h3>
+                <p>Explore an alternative to wheeled motion on lunar and Martian terrain.</p>
+              </div>
+              <div class="feature-card">
+                <span>Mechanism</span>
+                <h3>Energy capture</h3>
+                <p>Use a spring and ratcheting clutch to retain impact energy during landing.</p>
+              </div>
+              <div class="feature-card">
+                <span>Question</span>
+                <h3>Does it work?</h3>
+                <p>Compare predicted dynamics with measurements from a physical test rig.</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="model" class="content-section">
+            <p class="section-number">03 / Simulation model</p>
+            <h2>Starting with a simple, inspectable dynamic system.</h2>
+            <p>
+              The robot was modelled as a chassis and foot connected by a linear
+              spring. The system was dropped in free fall and its maximum spring
+              contraction was recorded. The first model showed the limits of a linear
+              spring for collecting the maximum impact energy.
+            </p>
+            <p>
+              A nonlinear spring was then introduced through the Simscape Driveline
+              library. The model also represented the ratcheting clutch, allowing the
+              predicted stair-step spring displacement to be compared with measured
+              velocity and acceleration data.
+            </p>
+            <div class="callout">
+              <p class="callout-title">Key model insight</p>
+              <p>
+                A nonlinear spring could provide higher force at low extension and
+                lower force at longer extension — a better match to the high momentum
+                and finite clutch resolution of the landing phase.
+              </p>
+            </div>
+          </section>
+
+          <section id="demonstrator" class="content-section">
+            <p class="section-number">04 / Physical demonstrator</p>
+            <h2>A mechanism made to expose the dynamics.</h2>
+            <p>
+              The mechanical demonstrator used a rack gear to connect the foot
+              directly to a ratcheting clutch. The architecture was intended to be
+              adaptable to the University of Manchester’s existing jumping-robot
+              designs, while keeping the energy-capture behaviour visible and testable.
+            </p>
+            <figure class="media-stage">
+              <img src="./assets/rover-demonstrator-20230818.jpg" alt="The hopping robot demonstrator with spring, rack gear and ratcheting clutch">
+              <figcaption>
+                Physical demonstrator · rack gear, spring support, chassis and clutch
+              </figcaption>
+            </figure>
+            <p>
+              The test rig used a sliding inclined platform. Its angle represented
+              lunar or Martian gravity, while high-speed and low-speed cameras captured
+              the impact and the losses occurring before impact.
+            </p>
+            <figure class="media-stage media-stage-wide">
+              <img src="./assets/rover-rig-20230626.jpg" alt="The low-gravity inclined drop-test rig assembled from aluminium extrusion">
+              <figcaption>
+                Low-gravity slide rig · assembled for lunar and Martian drop-test scenarios
+              </figcaption>
+            </figure>
+          </section>
+
+          <section id="tests" class="content-section">
+            <p class="section-number">05 / Experimental method</p>
+            <h2>Using cameras to turn a landing into measurable data.</h2>
+            <p>
+              A high-speed camera tracked the impact itself, while a low-speed camera
+              covered the whole slide to quantify losses before the impact. Tracker
+              was used to extract key points for position, velocity and acceleration.
+            </p>
+            <div class="evidence-grid">
+              <div>
+                <span>Test regime</span>
+                <h3>Lunar and Martian gravity</h3>
+                <p>The slide angle was set to represent the selected gravitational acceleration.</p>
+              </div>
+              <div>
+                <span>Data collection</span>
+                <h3>High-speed video</h3>
+                <p>2000 fps and 5000 fps recordings were compared for temporal resolution.</p>
+              </div>
+              <div>
+                <span>Processing</span>
+                <h3>Tracker</h3>
+                <p>Key points were tracked to obtain y-position, y-velocity and y-acceleration.</p>
+              </div>
+              <div>
+                <span>Reliability</span>
+                <h3>Design iteration</h3>
+                <p>Catastrophic spring-support failure led to added balancing mass and a more reliable drop.</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="evidence" class="content-section">
+            <p class="section-number">06 / Evidence from the drop tests</p>
+            <h2>The measured velocity showed the ratchet behaving as predicted.</h2>
+            <p>
+              The report’s strongest result was the stair-stepping feature in the
+              measured y-velocity. This matched the model’s prediction for a clutch
+              that holds the spring from recoil between ratcheting events.
+            </p>
+
+            <figure class="media-stage">
+              <img src="./assets/rover-datapoint-1.png" alt="Y-position, y-velocity and y-acceleration plot for a 0.255 kilogram drop" loading="lazy">
+              <figcaption>
+                Datapoint 1 · 0.255 kg drop from 0.49 m under lunar gravity
+              </figcaption>
+            </figure>
+            <p class="image-note">
+              The 2000 fps recording showed the ratcheting feature clearly in velocity,
+              but the acceleration trace did not resolve it as well.
+            </p>
+
+            <figure class="media-stage">
+              <img src="./assets/rover-datapoint-2.png" alt="Y-position, y-velocity and y-acceleration plot for a 0.275 kilogram drop" loading="lazy">
+              <figcaption>
+                Datapoint 2 · 0.275 kg drop from 0.80 m under lunar gravity
+              </figcaption>
+            </figure>
+            <p class="image-note">
+              The higher-speed data made the ratcheting events visible in both velocity
+              and acceleration, supporting the model’s predicted clutch dynamics.
+            </p>
+
+            <figure class="media-stage">
+              <img src="./assets/rover-datapoint-3.png" alt="Y-position, y-velocity and y-acceleration plot for a 0.275 kilogram drop" loading="lazy">
+              <figcaption>
+                Datapoint 3 · repeated 0.275 kg drop with a revised rig balance
+              </figcaption>
+            </figure>
+            <div class="callout">
+              <p class="callout-title">Interpretation</p>
+              <p>
+                The model was validated for the characteristic landing dynamics, but
+                the experimental efficiency data remained limited. The report states
+                that more runs and a more reliable spring-support design are needed
+                before a strong efficiency trend can be claimed.
+              </p>
+            </div>
+          </section>
+
+          <section id="learning" class="content-section">
+            <p class="section-number">07 / What this internship demonstrates</p>
+            <h2>From model to mechanism, and from measurement to judgement.</h2>
+            <div class="feature-grid">
+              <div class="feature-card">
+                <span>Modelling</span>
+                <h3>Simscape &amp; Simulink</h3>
+                <p>Built a first-principles model and used it to predict clutch and spring dynamics.</p>
+              </div>
+              <div class="feature-card">
+                <span>Experiment</span>
+                <h3>Test rig ownership</h3>
+                <p>Built, iterated and balanced a physical rig while diagnosing failures.</p>
+              </div>
+              <div class="feature-card">
+                <span>Reasoning</span>
+                <h3>Evidence limits</h3>
+                <p>Separated validated dynamics from efficiency claims that still needed more data.</p>
+              </div>
+            </div>
+            <p>
+              The durable outcome was not a single efficiency number. It was a
+              complete research loop: define the physical problem, model it, build
+              the mechanism, instrument the test, compare the evidence and state
+              what remains uncertain.
+            </p>
+            <a class="button button-primary" href="https://www.linkedin.com/in/iman-syahmi-jasni/overlay/Position/2196851253/treasury/?profileId=ACoAACaBHlIBvE6deHgpHr228iF163K2zogDF4Y" target="_blank" rel="noopener">View the full report on LinkedIn</a>
+          </section>
+        </article>
+      </div>
+    </main>
+
+    <footer>
+      <p>Iman Jasni · Robotics &amp; experimental R&amp;D</p>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+    <script src="./script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Fusion and nuclear R&D projects by Iman Jasni.">
+    <title>Fusion &amp; Nuclear R&amp;D — Iman Jasni</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./index.html"><span class="brand-mark">IJ</span><span>Iman Jasni</span></a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav"><span class="sr-only">Toggle navigation</span><span aria-hidden="true">☰</span></button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="./index.html">Summary</a><a href="./fusion.html">Fusion</a><a href="./laser.html">Experimental R&amp;D</a><a href="./foresight.html">Foresight</a><a href="./rover.html">Robotics</a><a href="./evidence.html">Evidence</a><a href="./astro.html">Astro</a><a href="./creative.html">Creative</a><a href="./skills.html">Skill atlas</a>
+        <button id="theme-button" class="theme-button" type="button">Dark mode</button>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero page-hero" aria-labelledby="hero-title">
+        <p class="eyebrow">Professional project chapter</p>
+        <h1 id="hero-title">Fusion &amp; nuclear R&amp;D</h1>
+        <p class="hero-copy">
+          A developing practice in neutron transport, shielding, activation,
+          breeder-material measurement and model-to-measurement reasoning.
+        </p>
+        <details class="depth-panel">
+          <summary>Open technical detail · hardware, software and evidence</summary>
+          <div class="depth-grid">
+            <div><span>Hardware</span><p>Shielding geometry · detectors · breeder-material samples</p></div>
+            <div><span>Software</span><p>OpenMC · Python · Linux/WSL · Git · Slurm/HPC</p></div>
+            <div><span>Evidence</span><p><a href="#shielding">Shielding checks</a> · <a href="#activation">activation</a> · <a href="#measurement">LSC/UQ</a></p></div>
+          </div>
+        </details>
+      </section>
+
+      <div class="page-layout">
+        <aside class="table-of-contents">
+          <p class="toc-label">On this page</p>
+          <a href="#role">Current role</a><a href="#shielding">Shielding</a><a href="#activation">Activation</a><a href="#measurement">Measurement</a><a href="#multiphysics">Multiphysics</a><a href="#next">Next problem</a>
+        </aside>
+
+        <article>
+          <section id="role" class="content-section">
+            <p class="section-number">01 / Current role</p>
+            <h2>Graduate R&amp;D Engineer, Fusion Technology</h2>
+            <p class="lead">
+              UK Atomic Energy Authority · Culham · September 2025 — Present
+            </p>
+            <p>
+              I translate loosely defined fusion questions into analytical or
+              computational studies: defining assumptions, sources, geometry,
+              materials, outputs and appropriate checks before interpreting results
+              for engineering use.
+            </p>
+            <div class="meta-list">
+              <p><strong>Core tools:</strong> OpenMC, Python-informed scientific workflows, Linux/WSL, Git, Slurm/HPC, ENDF/B-VIII.0.</p>
+              <p><strong>Core questions:</strong> How does the model behave? Which assumption is responsible for a discrepancy? What evidence is needed to trust a decision?</p>
+            </div>
+          </section>
+
+          <section id="shielding" class="content-section">
+            <p class="section-number">02 / Neutron shielding</p>
+            <h2>Comparing materials without relying on a single metric.</h2>
+            <p>
+              Shielding studies compare candidate materials under 14.1 MeV neutron
+              irradiation using transmission factor, energy-resolved behaviour,
+              thickness, mass and areal density.
+            </p>
+            <div class="evidence-grid">
+              <div><span>Model</span><h3>Fixed-source Monte Carlo</h3><p>Material, geometry, source, tally and variance considerations.</p></div>
+              <div><span>Check</span><h3>Material-definition audit</h3><p>Verified OpenMC conventions and PNNL compositions when rankings appeared non-physical.</p></div>
+              <div><span>Interpretation</span><h3>Trade-space reasoning</h3><p>Separated volumetric, gravimetric and attenuation-per-thickness performance.</p></div>
+            </div>
+            <div class="callout">
+              <p class="callout-title">A discrepancy worth noticing</p>
+              <p>
+                A non-physical material ranking exposed atom fractions mistakenly entered
+                as weight fractions. The inputs were corrected and the conclusions
+                reassessed — a concrete example of checking the model before trusting it.
+              </p>
+            </div>
+          </section>
+
+          <section id="activation" class="content-section">
+            <p class="section-number">03 / Activation</p>
+            <h2>From production fields to downstream activity.</h2>
+            <p>
+              Spatial activation work links isotope production with residence-time
+              distributions and radioactive decay. The aim is to understand how
+              activity evolves along a flowing system, rather than treating a single
+              production value as the answer.
+            </p>
+            <details><summary>Activated water</summary><p>Investigated N-16, N-17 and O-19 production fields, residence-time/decay reasoning and downstream activity/dose concepts.</p></details>
+            <details><summary>Activated air</summary><p>Investigated Ar-41 accumulation and decay, including the distinction between production rate, saturation activity and post-irradiation decay.</p></details>
+            <details><summary>Radiation-field reasoning</summary><p>Separated activity, photon yield, attenuation, geometry and fluence-to-dose conversion when considering detector shielding and component exposure.</p></details>
+          </section>
+
+          <section id="measurement" class="content-section">
+            <p class="section-number">04 / Breeder-material measurement</p>
+            <h2>Developing a model-to-measurement capability.</h2>
+            <p>
+              Current development extends from computational prediction into liquid
+              scintillation counting (LSC), uncertainty quantification and
+              breeder-material characterisation.
+            </p>
+            <div class="feature-grid">
+              <div class="feature-card"><span>Counting</span><h3>CPM / DPM</h3><p>Counting efficiency, background, count-time optimisation and low-signal sensitivity.</p></div>
+              <div class="feature-card"><span>Effects</span><h3>Quench &amp; temperature</h3><p>Understanding how preparation and environment affect a defensible result.</p></div>
+              <div class="feature-card"><span>Uncertainty</span><h3>Covariance &amp; limits</h3><p>Separating counting-statistics improvement from a non-zero uncertainty floor.</p></div>
+            </div>
+          </section>
+
+          <section id="multiphysics" class="content-section">
+            <p class="section-number">05 / Multiphysics</p>
+            <h2>Connecting neutron information to engineering models.</h2>
+            <p>
+              The Woodruff Engineering / Fusion Industry Programme internship
+              explored neutron-irradiation effects on HTS magnet concepts and developed
+              a workflow for transferring neutronics-derived information into MOOSE
+              heat-transfer analysis.
+            </p>
+            <p>
+              This work is best understood as a hand-off problem: the value lies in
+              preserving units, assumptions and physical meaning when one model feeds
+              another.
+            </p>
+          </section>
+
+          <section id="next" class="content-section">
+            <p class="section-number">06 / Next problem</p>
+            <h2>Own the complete validation chain.</h2>
+            <p>
+              The medium-term target is to own a complete problem: prediction,
+              experiment requirements, measurement, uncertainty budget, comparison,
+              discrepancy investigation and engineering recommendation.
+            </p>
+            <a class="button button-primary" href="./skills.html#core">View the core skill map</a>
+          </section>
+        </article>
+      </div>
+    </main>
+
+    <footer><p>Iman Jasni · Fusion &amp; nuclear R&amp;D</p><a href="#top">Back to top ↑</a></footer>
+    <script src="./script.js"></script>
+  </body>
+</html>

@@ -1,7 +1,19 @@
-# GitHub Pages workflow demo
+# Iman Jasni — professional portfolio demo
 
-This folder is a deliberately simple static website for learning the GitHub Pages
-publishing workflow. It has no build step and no package dependencies.
+This folder is a static professional portfolio based on the current career and
+evidence-bank documents. It has no build step and no package dependencies.
+
+The site now has:
+
+- a summary and timeline
+- a fusion and nuclear R&D chapter
+- a laser micromachining dissertation chapter
+- an engineering foresight chapter
+- a hopping-robot internship and experimental-R&D chapter
+- a visual evidence gallery sourced from LinkedIn activity
+- a target-first astrophotography archive with a reusable capture template
+- a creative/astrophotography chapter
+- a comprehensive skill atlas
 
 ## Preview locally
 
@@ -24,7 +36,20 @@ Then visit `http://localhost:8000`.
 6. Select `main` and `/ (root)`, then save.
 7. Wait for the Pages deployment and open the generated URL.
 
-## Important privacy limit
+## Content and privacy
+
+The public page intentionally omits private phone and email details. The
+WordPress export and source CV documents should not be committed to this public
+repository.
+
+## Add an astrophotography capture
+
+Open `astro-data.js` and copy one existing capture object into the correct
+target's `captures` array. Update the date, image path, telescope/lens, camera,
+mount, exposure, processing and notes. The archive layout is rendered by
+`astro.js`, so no HTML changes are needed for each new image.
+
+## Important GitHub Pages limit
 
 GitHub Free personal accounts cannot publish Pages from a private repository.
 GitHub Pro can keep the source repository private while publishing a public

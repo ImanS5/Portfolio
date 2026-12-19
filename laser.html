@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Laser micromachining and surface engineering dissertation by Iman Jasni.">
+    <title>Laser Micromachining — Iman Jasni</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./index.html"><span class="brand-mark">IJ</span><span>Iman Jasni</span></a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav"><span class="sr-only">Toggle navigation</span><span aria-hidden="true">☰</span></button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="./index.html">Summary</a><a href="./fusion.html">Fusion</a><a href="./laser.html">Experimental R&amp;D</a><a href="./foresight.html">Foresight</a><a href="./rover.html">Robotics</a><a href="./evidence.html">Evidence</a><a href="./astro.html">Astro</a><a href="./creative.html">Creative</a><a href="./skills.html">Skill atlas</a>
+        <button id="theme-button" class="theme-button" type="button">Dark mode</button>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero page-hero" aria-labelledby="hero-title">
+        <p class="eyebrow">MEng dissertation · 2024</p>
+        <h1 id="hero-title">Laser micromachining &amp; surface engineering</h1>
+        <p class="hero-copy">
+          A constrained experimental programme investigating UV laser processing
+          of graphite for micro electrospray thruster components.
+        </p>
+        <details class="depth-panel">
+          <summary>Open technical detail · hardware, software and evidence</summary>
+          <div class="depth-grid">
+            <div><span>Hardware</span><p>UV lasers · graphite · SEM · optical profilometer · UV-Vis</p></div>
+            <div><span>Software</span><p>Laser controls · image/data analysis · experiment logs</p></div>
+            <div><span>Evidence</span><p><a href="#comparison">pulse comparison</a> · <a href="#characterisation">characterisation</a> · <a href="#limits">limits</a></p></div>
+          </div>
+        </details>
+      </section>
+
+      <div class="page-layout">
+        <aside class="table-of-contents">
+          <p class="toc-label">On this page</p>
+          <a href="#problem">Problem</a><a href="#method">Method</a><a href="#comparison">Comparison</a><a href="#characterisation">Characterisation</a><a href="#limits">Evidence limits</a><a href="#learning">Learning</a>
+        </aside>
+
+        <article>
+          <section id="problem" class="content-section">
+            <p class="section-number">01 / Problem</p>
+            <h2>Can laser manufacturing make electrospray components more accessible?</h2>
+            <p class="lead">
+              Electrospray thrusters offer high efficiency and precise thrust, but
+              producing their sub-millimetre components has remained complex and expensive.
+            </p>
+            <p>
+              The dissertation asked whether UV laser machining could produce useful
+              graphite geometries, surface textures and potentially phase-changed
+              surface regions suitable for micro electrospray thruster arrays.
+            </p>
+          </section>
+
+          <section id="method" class="content-section">
+            <p class="section-number">02 / Experimental method</p>
+            <h2>Designing the programme around real machine constraints.</h2>
+            <p>
+              The work developed planar-array and orthogonal-array machining concepts,
+              then adapted the experimental plan around fixed galvo optics, beam
+              divergence, accessible machining orientations and limited laboratory time.
+            </p>
+            <div class="evidence-grid">
+              <div><span>Process</span><h3>Drilling &amp; cutting</h3><p>Controlled power, scanning speed, frequency and number of passes.</p></div>
+              <div><span>Atmosphere</span><h3>Glass-slide compromise</h3><p>Used UV-Vis to verify the alternative setup when an inert-atmosphere UV window was unavailable.</p></div>
+              <div><span>Safety</span><h3>Risk assessment</h3><p>Documented laser, fume, hot-debris, glass-fracture and access constraints.</p></div>
+            </div>
+          </section>
+
+          <section id="comparison" class="content-section">
+            <p class="section-number">03 / Picosecond vs nanosecond</p>
+            <h2>Comparing two pulse regimes under comparable settings.</h2>
+            <p>
+              A short experiment compared the Edgewave 100 W UV picosecond laser with
+              the VLASE 355 nm nanosecond marker laser. The nanosecond cuts showed
+              stronger burn-like regions, while the picosecond cuts did not show the
+              same appearance under comparable atmospheric conditions.
+            </p>
+            <div class="callout">
+              <p class="callout-title">Engineering interpretation</p>
+              <p>
+                The pulse regime and time between pulses were considered as possible
+                explanations. A failed glass-slide attempt also demonstrated how
+                thermal shock could introduce cool air and change the kerf appearance.
+              </p>
+            </div>
+          </section>
+
+          <section id="characterisation" class="content-section">
+            <p class="section-number">04 / Characterisation</p>
+            <h2>Using multiple instruments to investigate the result.</h2>
+            <div class="feature-grid">
+              <div class="feature-card"><span>SEM</span><h3>Hitachi S-3400N</h3><p>Investigated kerfs, cracking, deposited carbon, micro/nanospheres and sub-micron periodic features.</p></div>
+              <div class="feature-card"><span>Profilometry</span><h3>PolyTec TopMap</h3><p>Measured and inspected machined geometry and surface profiles.</p></div>
+              <div class="feature-card"><span>UV-Vis</span><h3>Optical transmittance</h3><p>Verified that the glass-slide arrangement transmitted enough 355 nm light for the experiment.</p></div>
+            </div>
+            <p>
+              LIPSS-like periodic features appeared in several operations. The
+              nanosecond laser also produced consistent sub-micron to micron-scale
+              spheres near kerf edges — potentially useful for hydrophobicity,
+              but requiring further contact-angle and repeatability work.
+            </p>
+          </section>
+
+          <section id="limits" class="content-section">
+            <p class="section-number">05 / Evidence limits</p>
+            <h2>Keeping the strongest claim within the evidence.</h2>
+            <p>
+              Attempts to produce diamond-like carbon (DLC) remained inconclusive.
+              The available SEM and optical characterisation could not prove a
+              graphite-to-DLC phase transformation.
+            </p>
+            <div class="callout">
+              <p class="callout-title">Scientific judgement</p>
+              <p>
+                The project demonstrated laser machining and surface texturing of
+                graphite. It did not overstate the DLC result — a key example of
+                protecting credibility by stating what the evidence cannot support.
+              </p>
+            </div>
+          </section>
+
+          <section id="learning" class="content-section">
+            <p class="section-number">06 / What the project demonstrates</p>
+            <h2>Experimental ownership, adaptation and restraint.</h2>
+            <p>
+              The durable evidence is a constrained experimental programme:
+              planning, parameter selection, adaptation, characterisation,
+              discrepancy investigation and clear communication of limitations.
+            </p>
+            <a class="button button-primary" href="./skills.html#core">View experimental skill map</a>
+          </section>
+        </article>
+      </div>
+    </main>
+
+    <footer><p>Iman Jasni · Experimental R&amp;D</p><a href="#top">Back to top ↑</a></footer>
+    <script src="./script.js"></script>
+  </body>
+</html>

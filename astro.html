@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Astrophotography archive by Iman Jasni, grouped by target and imaging system.">
+    <title>Astrophotography Archive — Iman Jasni</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./index.html" aria-label="Iman Jasni home">
+        <span class="brand-mark">IJ</span><span>Iman Jasni</span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Toggle navigation</span><span aria-hidden="true">☰</span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="./index.html">Summary</a>
+        <a href="./fusion.html">Fusion</a>
+        <a href="./laser.html">Experimental R&amp;D</a>
+        <a href="./foresight.html">Foresight</a>
+        <a href="./rover.html">Robotics</a>
+        <a href="./evidence.html">Evidence</a>
+        <a href="./astro.html">Astro</a>
+        <a href="./creative.html">Creative</a>
+        <a href="./skills.html">Skill atlas</a>
+        <button id="theme-button" class="theme-button" type="button">Dark mode</button>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero page-hero" aria-labelledby="hero-title">
+        <p class="eyebrow">Astrophotography archive · target and system timeline</p>
+        <h1 id="hero-title">The same sky, captured by different systems.</h1>
+        <p class="hero-copy">
+          A target-first archive designed to compare Andromeda, Orion and other
+          objects across years, cameras, telescopes, mounts and processing workflows.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#archive">Browse the archive</a>
+          <a class="button button-secondary" href="#update">How to add a capture</a>
+        </div>
+      </section>
+
+      <div class="page-layout">
+        <aside class="table-of-contents">
+          <p class="toc-label">On this page</p>
+          <a href="#archive">Target archive</a>
+          <a href="#update">Add a capture</a>
+          <a href="#method">Method</a>
+        </aside>
+
+        <article>
+          <section id="archive" class="content-section">
+            <p class="section-number">01 / Target archive</p>
+            <h2>Grouped by target, ordered by capture date.</h2>
+            <p class="lead">
+              The archive is intentionally target-first. When the same object is
+              captured by a new system, add another capture beneath the existing
+              target instead of creating a separate gallery.
+            </p>
+            <div id="astro-archive" aria-live="polite"></div>
+          </section>
+
+          <section id="update" class="content-section">
+            <p class="section-number">02 / Add a capture</p>
+            <h2>A single data file controls the whole archive.</h2>
+            <p>
+              Open <code>astro-data.js</code>, copy one existing capture object,
+              update the date and equipment fields, and paste it into the correct
+              target's <code>captures</code> array. No HTML layout changes are needed.
+            </p>
+            <div class="meta-list">
+              <p><strong>1. Add the image:</strong> place a local, optimised image in <code>assets/</code>.</p>
+              <p><strong>2. Copy a capture:</strong> duplicate an existing object in <code>astro-data.js</code>.</p>
+              <p><strong>3. Fill the fields:</strong> date, image path, telescope/lens, camera, mount, exposure, processing and notes.</p>
+              <p><strong>4. Preview:</strong> open <code>astro.html</code> locally and check the target and date.</p>
+            </div>
+            <div class="callout">
+              <p class="callout-title">Equipment details</p>
+              <p>
+                The current entries use “Details pending” because exact telescope,
+                camera, mount and exposure information has not yet been confirmed.
+                Replace those values as the equipment record becomes available.
+              </p>
+            </div>
+          </section>
+
+          <section id="method" class="content-section">
+            <p class="section-number">03 / Method and interpretation</p>
+            <h2>Equipment is context, not decoration.</h2>
+            <p>
+              The archive will eventually compare imaging systems as a controlled
+              visual experiment: the target stays constant while telescope,
+              camera, mount, exposure, sky conditions and processing change.
+            </p>
+            <div class="feature-grid">
+              <div class="feature-card"><span>Acquire</span><h3>Capture context</h3><p>Record the date, system, target, exposure and observing conditions.</p></div>
+              <div class="feature-card"><span>Process</span><h3>Workflow context</h3><p>Record calibration, stacking, colour and final image-processing tools.</p></div>
+              <div class="feature-card"><span>Compare</span><h3>System differences</h3><p>Use repeated targets to examine how different systems change the result.</p></div>
+            </div>
+          </section>
+        </article>
+      </div>
+    </main>
+
+    <footer><p>Iman Jasni · Astrophotography archive</p><a href="#top">Back to top ↑</a></footer>
+    <script src="./script.js"></script>
+    <script src="./astro-data.js"></script>
+    <script src="./astro.js"></script>
+  </body>
+</html>
