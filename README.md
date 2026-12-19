@@ -9,6 +9,7 @@ The site now has:
 - a fusion and nuclear R&D chapter
 - a laser micromachining dissertation chapter
 - an engineering foresight chapter
+- a hopping-robot internship and experimental-R&D chapter
 - a creative/astrophotography chapter
 - a comprehensive skill atlas
 
