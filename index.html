@@ -23,6 +23,7 @@
         <a href="./laser.html">Experimental R&D</a>
         <a href="./foresight.html">Foresight</a>
         <a href="./rover.html">Robotics</a>
+        <a href="./evidence.html">Evidence</a>
         <a href="./creative.html">Creative</a>
         <a href="./skills.html">Skill atlas</a>
         <button id="theme-button" class="theme-button" type="button">Dark mode</button>
@@ -92,59 +93,119 @@
             <p class="section-number">02 / Timeline</p>
             <h2>From undergraduate engineering to fusion R&amp;D.</h2>
             <div class="timeline">
-              <article>
+              <article class="timeline-card">
                 <p class="timeline-date">2026 — Present</p>
                 <h3>Graduate R&amp;D Engineer, Fusion Technology</h3>
-                <p class="timeline-place">UK Atomic Energy Authority · Culham</p>
-                <p>
+                <p class="timeline-place">UK Atomic Energy Authority · Culham · Graduate R&amp;D Engineer</p>
+                <p class="timeline-summary">
                   Neutron shielding, activation, breeder-material analysis, LSC/UQ,
                   HPC workflows and physical interpretation of computational results.
                 </p>
+                <div class="timeline-tech">
+                  <div><span>Hardware</span><p>Shielding geometries · detectors · breeder-material samples</p></div>
+                  <div><span>Software</span><p>OpenMC · Python · Linux/WSL · Git · Slurm</p></div>
+                  <div><span>Evidence</span><p>Model checks · counting data · uncertainty reasoning</p></div>
+                </div>
+                <details class="timeline-detail">
+                  <summary>Open technical detail</summary>
+                  <p>Current work includes 14.1 MeV shielding comparisons, activation and residence-time reasoning, and developing liquid-scintillation counting into a model-to-measurement workflow.</p>
+                  <a class="evidence-link" href="./fusion.html#role">Open the fusion R&amp;D chapter →</a>
+                </details>
               </article>
-              <article>
+              <article class="timeline-card">
                 <p class="timeline-date">2024</p>
                 <h3>Woodruff Engineering · Fusion Industry Programme</h3>
-                <p class="timeline-place">HTS magnet and neutronics internship</p>
-                <p>
+                <p class="timeline-place">Fusion Industry Programme · HTS magnet and neutronics internship</p>
+                <p class="timeline-summary">
                   Investigated neutron-irradiation effects on HTS magnet concepts,
                   connecting OpenMC neutronics with MOOSE heat-transfer analysis.
                 </p>
+                <div class="timeline-tech">
+                  <div><span>Hardware</span><p>HTS magnet concepts · irradiation environment</p></div>
+                  <div><span>Software</span><p>OpenMC · MOOSE · multiphysics hand-off</p></div>
+                  <div><span>Evidence</span><p>Neutron fields · heat-transfer assumptions · unit checks</p></div>
+                </div>
+                <details class="timeline-detail">
+                  <summary>Open technical detail</summary>
+                  <p>The key challenge was preserving units, assumptions and physical meaning while transferring neutronics-derived information into a heat-transfer model.</p>
+                  <a class="evidence-link" href="./fusion.html#multiphysics">Open the multiphysics evidence →</a>
+                </details>
               </article>
-              <article>
+              <article class="timeline-card">
                 <p class="timeline-date">2024</p>
                 <h3>MEng Mechanical Engineering · Laser dissertation</h3>
-                <p class="timeline-place">The University of Manchester</p>
-                <p>
+                <p class="timeline-place">The University of Manchester · MEng dissertation</p>
+                <p class="timeline-summary">
                   Designed and ran a constrained UV-laser machining and surface-engineering
                   programme using SEM, optical profilometry and UV-Vis characterisation.
                 </p>
+                <div class="timeline-tech">
+                  <div><span>Hardware</span><p>UV lasers · graphite · SEM · profilometer · UV-Vis</p></div>
+                  <div><span>Software</span><p>Laser controls · image/data analysis</p></div>
+                  <div><span>Evidence</span><p>Kerfs · periodic features · spheres · limits</p></div>
+                </div>
+                <details class="timeline-detail">
+                  <summary>Open technical detail</summary>
+                  <p>The project compared picosecond and nanosecond processing, investigated LIPSS-like features and kept the DLC claim within the available evidence.</p>
+                  <a class="evidence-link" href="./laser.html#characterisation">Open the characterisation evidence →</a>
+                </details>
               </article>
-              <article>
+              <article class="timeline-card">
                 <p class="timeline-date">2024</p>
                 <h3>Engineering foresight · Fusion superconductors</h3>
-                <p class="timeline-place">Technology strategy and scenario work</p>
-                <p>
+                <p class="timeline-place">Technology strategy · scenario and roadmapping work</p>
+                <p class="timeline-summary">
                   Compared REBCO, MgB₂, iron-pnictide and low-temperature superconductors
                   across performance, manufacturing, cost, supply chain and sustainability.
                 </p>
+                <div class="timeline-tech">
+                  <div><span>Hardware</span><p>REBCO · MgB₂ · iron-pnictide · hybrid magnet concepts</p></div>
+                  <div><span>Software</span><p>PESTEL · scenario analysis · roadmapping</p></div>
+                  <div><span>Evidence</span><p>Performance · manufacturing · cost · supply chain</p></div>
+                </div>
+                <details class="timeline-detail">
+                  <summary>Open technical detail</summary>
+                  <p>The work compared technical performance with infrastructure, supply-chain and sustainability constraints, and later distinguished coursework foresight from an established recommendation.</p>
+                  <a class="evidence-link" href="./foresight.html#strategy">Open the foresight chapter →</a>
+                </details>
               </article>
-              <article>
+              <article class="timeline-card">
                 <p class="timeline-date">2023</p>
                 <h3>Space robotics research internship</h3>
-                <p class="timeline-place">The University of Manchester</p>
-                <p>
+                <p class="timeline-place">The University of Manchester · Summer research internship</p>
+                <p class="timeline-summary">
                   Modelled jumping-robot dynamics, manufactured mechanical demonstrator
                   components and supported low-gravity drop testing.
                 </p>
+                <div class="timeline-tech">
+                  <div><span>Hardware</span><p>Rack gear · ratchet · springs · high-speed cameras</p></div>
+                  <div><span>Software</span><p>Simscape · Simulink · Tracker</p></div>
+                  <div><span>Evidence</span><p>Velocity stair-step · acceleration data · rig failures</p></div>
+                </div>
+                <details class="timeline-detail">
+                  <summary>Open technical detail</summary>
+                  <p>The project linked a first-principles model to a physical demonstrator and measured clutch dynamics, while keeping efficiency claims within the limited dataset.</p>
+                  <a class="evidence-link" href="./rover.html#evidence">Open the drop-test evidence →</a>
+                </details>
               </article>
-              <article>
+              <article class="timeline-card">
                 <p class="timeline-date">2022 — 2025</p>
                 <h3>Astronomy society leadership and outreach</h3>
-                <p class="timeline-place">Chair, inclusion officer and astrophotographer</p>
-                <p>
+                <p class="timeline-place">Astronomy society · Chair, inclusion officer and astrophotographer</p>
+                <p class="timeline-summary">
                   Led observing and imaging activity, managed equipment, wrote SOPs,
                   trained members and communicated astronomy to public audiences.
                 </p>
+                <div class="timeline-tech">
+                  <div><span>Hardware</span><p>Telescopes · cameras · mounts · observing equipment</p></div>
+                  <div><span>Software</span><p>SIRIL · Deep Sky Stacker · DaVinci Resolve</p></div>
+                  <div><span>Evidence</span><p>Imaging · SOPs · training · public outreach</p></div>
+                </div>
+                <details class="timeline-detail">
+                  <summary>Open technical detail</summary>
+                  <p>The parallel track developed patient observation, equipment ownership, visual processing and the ability to explain complex systems to non-specialists.</p>
+                  <a class="evidence-link" href="./creative.html#gallery">Open the visual practice →</a>
+                </details>
               </article>
             </div>
           </section>
@@ -197,6 +258,11 @@
                 <span>Summer internship · 2023</span>
                 <h3>Hopping robot dynamics</h3>
                 <p>Simscape modelling, mechanical demonstrator, low-gravity drop tests and video-based evidence.</p>
+              </a>
+              <a class="project-card" href="./evidence.html">
+                <span>Visual evidence archive</span>
+                <h3>Images, activity and sources</h3>
+                <p>Selected LinkedIn activity media with short interpretations and source links.</p>
               </a>
               <a class="project-card" href="./creative.html">
                 <span>Parallel practice</span>
