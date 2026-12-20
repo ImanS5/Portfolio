@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Online research monograph: Novel geometries for laser micromachining and surface treatment of carbon for micro electrospray thrusters (MEng dissertation, 2024).">
+    <title>Laser Micromachining of Carbon — Iman Jasni (Monograph)</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./index.html"><span class="brand-mark">IJ</span><span>Iman Jasni</span></a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav"><span class="sr-only">Toggle navigation</span><span aria-hidden="true">☰</span></button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="./index.html">Summary</a><a href="./fusion.html">Fusion</a><a href="./coursework_2.html">Coursework</a><a href="./rover.html">Robotics</a><a href="./evidence.html">Evidence</a><a href="./astro.html">Astro</a><a href="./creative.html">Creative</a><a href="./skills.html">Skill atlas</a>
+        <button id="theme-button" class="theme-button" type="button">Dark mode</button>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero page-hero" aria-labelledby="hero-title">
+        <p class="eyebrow">MEng (Hons) Dissertation · 2024 · University of Manchester</p>
+        <h1 id="hero-title">Laser micromachining &amp; surface engineering of carbon</h1>
+        <p class="hero-copy">
+          Novel geometries for UV laser processing and surface treatment of flexible graphite
+          for micro electrospray thrusters — structured as an online research paper with
+          cross-linked evidence, raw tables, and scope limits.
+        </p>
+
+        <div class="paper-meta-strip" aria-label="Paper metadata">
+          <span><strong>Author:</strong> Iman Syahmi bin Jasni </span>
+          <span><strong>Supervisor:</strong> Dr. Olivier Allegre (MACE LPRC)</span>
+          <span><strong>Workpiece:</strong> 0.5 mm Goodfellow graphite (99.8%)</span>
+          <button type="button" class="button button-secondary" data-copy-bibtex>Copy BibTeX</button>
+        </div>
+
+        <div class="audience-bar" aria-label="Reading tracks">
+          <span><strong>Jump by reader:</strong></span>
+          <a class="fig-ref" href="#sec-abstract">Abstract &amp; claims</a>
+          <a class="fig-ref" href="#sec-methods">Methods &amp; optics</a>
+          <a class="fig-ref" href="#sec-results">Results &amp; SEM</a>
+          <a class="fig-ref" href="#sec-data">Appendix C tables</a>
+          <a class="fig-ref" href="#sec-appendices">Risk &amp; planning</a>
+          <a class="fig-ref" href="#sec-refs">References</a>
+        </div>
+
+        <details class="depth-panel">
+          <summary>Paper citation &amp; BibTeX</summary>
+          <pre id="bibtex-block" class="terminal">@mastersthesis{jasni2024laser,
+  author  = {Jasni, Iman Syahmi},
+  title   = {Novel Geometries for Laser Micromachining and Surface Treatment of Carbon into its Allotropes for Mass Manufacturing of Micro Electrospray Thrusters},
+  school  = {The University of Manchester},
+  year    = {2024}
+}</pre>
+        </details>
+      </section>
+
+      <div class="page-layout">
+        <aside class="table-of-contents" aria-label="Sections">
+          <p class="toc-label">Article outline</p>
+          <a href="#sec-abstract">1. Abstract &amp; scope</a>
+          <a href="#sec-lit">2. Literature &amp; physics</a>
+          <a href="#sec-methods">3. Methods &amp; optics</a>
+          <a href="#uv-vis-verification">3B. UV-Vis verification</a>
+          <a href="#sec-equipment">4. Apparatus &amp; gallery</a>
+          <a href="#sec-results">5. Results &amp; anomalies</a>
+          <a href="#sec-limits">6. Evidence limits</a>
+          <a href="#sec-data">7. Appendix C data</a>
+          <a href="#sec-appendices">8. Risk &amp; Gantt</a>
+          <a href="#sec-refs">9. References</a>
+        </aside>
+
+        <article>
+          <section id="sec-abstract" class="content-section">
+            <p class="section-number">01 / Abstract &amp; claims ledger</p>
+            <h2>What was demonstrated vs. what remains unproven.</h2>
+            <p class="lead">
+              UV laser machining of 0.5 mm flexible graphite was evaluated as a route to lower
+              manufacturing barriers for microsatellite electrospray thrusters <a class="cite-ref" href="#ref-dale-2020">[Dale et al., 2020]</a>.
+            </p>
+            <div class="evidence-grid">
+              <div><span>Demonstrated</span><h3>Drilling, cutting &amp; texturing</h3><p>Both Edgewave 355 nm ps and VLASE 355 nm ns lasers produced arrays; see <a class="fig-ref" href="#fig-45">Fig. 45</a> and <a class="tbl-ref" href="#tbl-2">Table 2–9</a>.</p></div>
+              <div><span>Unexpected</span><h3>Glass microlensing &amp; spheres</h3><p>Thermal glass-slide compromises created W-kerfs (<a class="fig-ref" href="#fig-43">Fig. 43</a>) and ns kerf-edge spheres (<a class="fig-ref" href="#fig-47">Fig. 47</a>).</p></div>
+              <div><span>Inconclusive</span><h3>Graphite-to-DLC transition</h3><p>BSE contrast (<a class="fig-ref" href="#fig-49">Fig. 49</a>) could not prove sp²→sp³ conversion without Raman/XRD <a class="cite-ref" href="#ref-wu-2022">[Wu et al., 2022]</a>.</p></div>
+            </div>
+          </section>
+
+          <section id="sec-lit" class="content-section">
+            <p class="section-number">02 / Literature &amp; governing relations</p>
+            <h2>Electrospray onset, carbon allotropes, and UV-plasma shielding.</h2>
+            <p>
+              Emitter geometry governs onset voltage and dendritic fouling <a class="cite-ref" href="#ref-ma-2020">[Ma et al., 2020]</a>;
+              polarization-tuned LIPSS and directional wetting inform passive propellant return <a class="cite-ref" href="#ref-skoulas-2017">[Skoulas et al., 2017]</a>, <a class="cite-ref" href="#ref-nam-2022">[Nam et al., 2022]</a>.
+            </p>
+            <div id="eq-1" class="equation-box">
+              V_onset = (γ · r_a / ε_0) · ln(4d / r_a)
+              <span class="eq-meta">Eq. 1 — Capillary onset voltage relation; see <a class="fig-ref" href="#fig-16-placeholder">Fig. 16 (plot pending)</a>.</span>
+            </div>
+            <div id="eq-2" class="equation-box">
+              E = h·c / λ  (355 nm ≈ 3.49 eV) · I = P_peak / A_focal · F = E_pulse / A_focal
+              <span class="eq-meta">Eq. 2–3 — Photon energy, peak intensity, and fluence; compare <a class="fig-ref" href="#fig-25-placeholder">Fig. 25 (plot pending)</a> and <a class="cite-ref" href="#ref-li-2020">[Li &amp; Guan, 2020]</a>.</span>
+            </div>
+            <div id="fig-16-placeholder" class="plot-placeholder">
+              <strong>Placeholder — Fig. 16 (Onset Voltage vs. Tip Radii):</strong> Export MATLAB/PNG asset to <code>./assets/fig-16-onset.png</code>.
+            </div>
+            <div id="fig-25-placeholder" class="plot-placeholder">
+              <strong>Placeholder — Fig. 25 (Log10 Peak Power vs. Fluence):</strong> Export compound plot to <code>./assets/fig-25-fluence.png</code>.
+            </div>
+          </section>
+
+          <section id="sec-methods" class="content-section">
+            <p class="section-number">03 / Experimental method</p>
+            <h2>Fixed galvo constraints, twin-hole emitters, and oxygen compromises.</h2>
+            <p>
+              Because LPRC lacked a trepanning head and UV-windowed argon chamber, emitter concepts
+              adapted to twin-hole overlapping drilling (<a class="fig-ref" href="#eq-1">Eq. 1</a>) and 1 mm glass-slide covers.
+              SPECORD 250 UV-Vis exports (<code>glass slide.csv</code> / <code>.dx</code>) agreed at ~87.05%T at 355 nm.
+            </p>
+            <p><a class="fig-ref" href="#uv-vis-verification">See the UV-Vis verification section for the 355 nm transmission result.</a></p>
+          </section>
+
+          <section id="uv-vis-verification" class="content-section uv-vis-section">
+            <p class="section-number">03B / UV-Vis optical verification</p>
+            <h2>Glass-slide transmission at 355 nm.</h2>
+            <p>
+              Because the inert gas chamber at MACE LPRC lacked a UV-transparent window,
+              a 1 mm glass slide was used as a compromise to isolate the graphite workpiece
+              from atmospheric oxygen during 355 nm UV laser processing. The slide was
+              characterised using an <strong>Analytik Jena SPECORD 250</strong>
+              spectrophotometer exported via <code>WinASPECT</code>.
+            </p>
+
+            <figure class="media-stage">
+              <img src="./assets/laser-gallery-specord.jpg" alt="Analytik Jena SPECORD 250 UV-Vis spectrometer" loading="lazy">
+              <figcaption>
+                <strong>Instrument:</strong> Analytik Jena SPECORD 250 used for the
+                300–1100 nm glass-slide scan. At the <strong>355 nm</strong> laser
+                wavelength, measured transmittance is <strong>87.05%</strong>.
+              </figcaption>
+            </figure>
+
+            <div class="callout">
+              <p class="callout-title">Key scan metrics</p>
+              <ul>
+                <li><strong>Wavelength range:</strong> 300–1100 nm (801 data points, 1 nm resolution)</li>
+                <li><strong>Transmittance at 355 nm:</strong> 87.05%</li>
+                <li><strong>Peak transmittance:</strong> 91.81% at 507 nm</li>
+                <li><strong>Minimum transmittance:</strong> 0.36% at 300 nm</li>
+              </ul>
+            </div>
+
+            <details class="depth-panel">
+              <summary>View raw instrument metadata (JCAMP-DX v4.24 header)</summary>
+              <pre class="terminal"><code>##TITLE=Probenwerte
+##JCAMP-DX=4.24
+##DATA TYP=UV/VIS SPECTRUM
+##ORIGIN=exportet by WinASPECT - Analytik Jena AG
+##INSTRUMENT=SPECORD 250 - 222P126
+##DATE=31.03.2006  *
+##TIME=00:13:15
+##XUNITS=NANOMETERS
+##YUNITS=TRANSMITTANCE
+##XFACTOR=1.0
+##YFACTOR=0.00260986264048357
+##FIRSTX=300
+##LASTX=1100
+##MINY=0.362002193927765
+##MAXY=91.8133163452148
+##NPOINTS=801
+##DELTAX=1</code></pre>
+              <p>
+                * Note: The embedded <code>2006</code> timestamp reflects an unset
+                system clock on the legacy lab PC running WinASPECT.
+              </p>
+            </details>
+          </section>
+
+          <section id="sec-equipment" class="content-section">
+            <p class="section-number">04 / Apparatus &amp; gallery</p>
+            <h2>Instruments and datasheet cross-checks.</h2>
+            <p>
+              Specs verified against <a href="https://edge-wave.de/wp-content/uploads/2024/10/PX-Serie.pdf" target="_blank" rel="noopener">Edgewave PX</a>,
+              <a href="https://laserlines.co.uk/wp-content/uploads/2018/07/DS-VLASESeries-ENA4-1.pdf" target="_blank" rel="noopener">VLASE</a>,
+              <a href="https://analytik-jena.de/import/assets/12561109_TechData_SPECORD_PLUS_Series_en.pdf" target="_blank" rel="noopener">SPECORD</a>,
+              <a href="https://www.hitachi-hightech.com/global/products/microscopes/sem/" target="_blank" rel="noopener">Hitachi SEM</a>, and
+              <a href="https://www.polytec.com/en/surface-metrology/optical-profilometers/microscope-based-surface-profiler/micro-view" target="_blank" rel="noopener">Polytec Micro.View</a>.
+            </p>
+            <div class="gallery equipment-gallery">
+              <figure id="fig-13"><img src="./assets/laser-gallery-edgewave.jpg" alt="Edgewave 100 W UV picosecond laser station" loading="lazy"><figcaption>Edgewave 100 W enclosure (<a href="#sec-data">Table 2, 4, 6–7</a>).</figcaption></figure>
+              <figure id="fig-26"><img src="./assets/laser-gallery-sem.jpg" alt="Hitachi S-3400N SEM workstation" loading="lazy"><figcaption>Hitachi S-3400N SEM (<a href="#fig-49">Fig. 49</a>).</figcaption></figure>
+              <figure id="fig-27"><img src="./assets/laser-gallery-profilometer.jpg" alt="PolyTec TopMap Micro.View profiler" loading="lazy"><figcaption>PolyTec TopMap Micro.View (<a href="#fig-43">Fig. 43</a>).</figcaption></figure>
+              <figure id="fig-23"><img src="./assets/laser-gallery-specord.jpg" alt="Analytik Jena SPECORD 250 UV-Vis" loading="lazy"><figcaption>SPECORD 250 UV-Vis (<a href="#fig-22-placeholder">Fig. 22</a>).</figcaption></figure>
+            </div>
+          </section>
+
+          <section id="sec-results" class="content-section">
+            <p class="section-number">05 / Results &amp; anomalies</p>
+            <h2>Drilling saturation, glass-slide failure modes, and regime contrast.</h2>
+            <div class="gallery">
+              <figure id="fig-39"><img src="./assets/laser-sem-se.jpg" alt="SEM SE kerf micrograph" loading="lazy"><figcaption>SE kerf morphology (3 kV, 2.50k); compare <a href="#fig-49">BSE Fig. 49</a>.</figcaption></figure>
+              <figure id="fig-49"><img src="./assets/laser-sem-bse.jpg" alt="SEM BSE kerf micrograph" loading="lazy"><figcaption>BSE contrast (10 kV) — uniform carbon contrast, no confirmed DLC.</figcaption></figure>
+              <figure id="fig-47"><img src="./assets/laser-sem-lipss-vlase.jpg" alt="VLASE nanosecond kerf and spheres" loading="lazy"><figcaption>VLASE 355 nm kerf-edge micro/nanospheres; see <a href="#tbl-9">Table 9</a>.</figcaption></figure>
+              <figure id="fig-45"><img src="./assets/laser-keyence-vlase-1000.jpg" alt="VLASE 1000-pass cuts" loading="lazy"><figcaption>VLASE 1000-pass cuts showing thermal halo vs. ps ablation.</figcaption></figure>
+            </div>
+            <figure id="fig-43" class="media-stage">
+              <img src="./assets/laser-profilometer-w-profile.jpg" alt="W-shaped kerf profile under glass" loading="lazy">
+              <figcaption>W-shaped kerf from glass-slide back-reflection and microlensing (see <a href="#tbl-7">Table 7</a>).</figcaption>
+            </figure>
+            <div id="fig-30-33-placeholder" class="plot-placeholder">
+              <strong>Placeholders — Figs. 30, 33, 38, 46:</strong> Add exported trend plots (<code>fig-30-drilling.png</code>, <code>fig-33-passes.png</code>, <code>fig-38-air-glass.png</code>, <code>fig-46-vlase.png</code>) or bind CSVs.
+            </div>
+          </section>
+
+          <section id="sec-limits" class="content-section">
+            <p class="section-number">06 / Evidence limits</p>
+            <h2>Unverified claims and measurement caveats.</h2>
+            <ul class="workflow-list">
+              <li><strong>Shadowing &amp; focus:</strong> High-aspect graphite holes caused null profiler readings; <a href="#tbl-3">Table 3</a> has sparse early runs.</li>
+              <li><strong>Replicate count:</strong> Air vs. glass comparisons (<a href="#tbl-6">Table 6–7</a>) lack balanced repeats for causal proof.</li>
+              <li><strong>Phase ID:</strong> Raman/XRD were not acquired; DLC remains a hypothesis <a class="cite-ref" href="#ref-robertson-2002">[Robertson, 2002]</a>.</li>
+            </ul>
+          </section>
+
+          <section id="sec-data" class="content-section">
+            <p class="section-number">07 / Appendix C — Machine-readable tables</p>
+            <h2>Click any column header to sort.</h2>
+
+            <h3 id="tbl-2">Table 2–3 · Edgewave drilling (14.18 W, 398.6 kHz, 3.70 J/cm²)</h3>
+            <div class="data-table-wrap">
+              <table id="tbl-3" data-sortable>
+                <thead>
+                  <tr>
+                    <th data-col="0">Pulse (ms)</th>
+                    <th data-col="1">Pulses</th>
+                    <th data-col="2">Mean Depth (µm)</th>
+                    <th data-col="3">Mean Dia (µm)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>0.0206</td><td>8210</td><td>—</td><td>72.0</td></tr>
+                  <tr><td>0.1003</td><td>40000</td><td>52.29</td><td>87.9</td></tr>
+                  <tr><td>0.2006</td><td>80000</td><td>74.65</td><td>119.4</td></tr>
+                  <tr><td>0.5060</td><td>202000</td><td>79.90</td><td>114.8</td></tr>
+                  <tr><td>1.2000</td><td>478000</td><td>102.41</td><td>145.3</td></tr>
+                  <tr><td>2.0440</td><td>815000</td><td>99.23</td><td>180.1</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3 id="tbl-6">Table 6–7 · Cutting snapshots (width / depth in µm)</h3>
+            <div class="data-table-wrap">
+              <table id="tbl-7" data-sortable>
+                <thead>
+                  <tr>
+                    <th data-col="0">Regime</th>
+                    <th data-col="1">Passes</th>
+                    <th data-col="2">Speed (mm/s)</th>
+                    <th data-col="3">Width (µm)</th>
+                    <th data-col="4">Depth (µm)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>Air (Run 1)</td><td>10</td><td>50</td><td>58</td><td>14.0</td></tr>
+                  <tr><td>Air (Run 1)</td><td>100</td><td>50</td><td>64</td><td>51.3</td></tr>
+                  <tr><td>Glass (Run 2)</td><td>100</td><td>50</td><td>56</td><td>4.0</td></tr>
+                  <tr><td>Glass (Run 2)</td><td>200</td><td>500</td><td>43</td><td>32.7</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3 id="tbl-9">Table 8–9 · VLASE 355 nm marker (3 W, 50 kHz)</h3>
+            <div class="data-table-wrap">
+              <table data-sortable>
+                <thead>
+                  <tr>
+                    <th data-col="0">Passes</th>
+                    <th data-col="1">10 mm/s W</th>
+                    <th data-col="2">10 mm/s D</th>
+                    <th data-col="3">50 mm/s W</th>
+                    <th data-col="4">50 mm/s D</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>10</td><td>82</td><td>59.0</td><td>70</td><td>35.0</td></tr>
+                  <tr><td>100</td><td>88</td><td>60.5</td><td>50</td><td>52.0</td></tr>
+                  <tr><td>1000</td><td>89</td><td>82.0</td><td>85</td><td>69.0</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section id="sec-appendices" class="content-section">
+            <p class="section-number">08 / Appendices A &amp; B</p>
+            <h2>Risk assessment (IJ-01) and project planning.</h2>
+            <details>
+              <summary>Appendix B summary · Form IJ-01 (29/01/2024, checked by O. Allegre)</summary>
+              <p>Interlocked Class 4 UV enclosures, COSHH fume filtration, thermal-shock glass awareness, and remote camera monitoring; all listed hazards rated Low / Adequately controlled (A).</p>
+            </details>
+            <details>
+              <summary>Appendix A placeholders · Figs. 51–56 (Obsidian maps &amp; Gantt charts)</summary>
+              <p>Link exported tech-tree and Gantt PNGs here once cropped from the DOCX.</p>
+            </details>
+          </section>
+
+          <section id="sec-refs" class="content-section">
+            <p class="section-number">09 / References</p>
+            <ol class="citation-list">
+              <li id="ref-dale-2020">Dale, E., Jorns, B., &amp; Gallimore, A. (2020). Future Directions for Electric Propulsion Research. <em>Aerospace</em>, 7(9), 120. <a href="https://doi.org/10.3390/aerospace7090120" target="_blank" rel="noopener">DOI</a></li>
+              <li id="ref-li-2020">Li, X., &amp; Guan, Y. (2020). Theoretical fundamentals of short pulse laser–metal interaction. <em>Nanotechnology and Precision Engineering</em>, 3(3), 105–125. <a href="https://doi.org/10.1016/j.npe.2020.08.001" target="_blank" rel="noopener">DOI</a></li>
+              <li id="ref-ma-2020">Ma, C., Ma, C., &amp; Ryan, C. (2020). Design and characterisation of electrospray thrusters with high emission density. <a href="https://eprints.soton.ac.uk/447836/" target="_blank" rel="noopener">Repository</a></li>
+              <li id="ref-nam-2022">Nam, K.-H. et al. (2022). Directional hydrophobicity / droplet manipulation study (cited in dissertation Ch. 2).</li>
+              <li id="ref-robertson-2002">Robertson, J. (2002). Diamond-like amorphous carbon. <em>Materials Science and Engineering: R: Reports</em>, 37(4–6), 129–281. <a href="https://doi.org/10.1016/s0927-796x(02)00005-0" target="_blank" rel="noopener">DOI</a></li>
+              <li id="ref-skoulas-2017">Skoulas, E. et al. (2017). Biomimetic surface structuring using cylindrical vector femtosecond laser beams. <em>Scientific Reports</em>, 7(1). <a href="https://doi.org/10.1038/srep45114" target="_blank" rel="noopener">DOI</a></li>
+              <li id="ref-wu-2022">Wu, C. et al. (2022). High-quality cutting of polypropylene film by UV nanosecond laser. <em>Optics and Laser Technology</em>, 147, 107600. <a href="https://doi.org/10.1016/j.optlastec.2021.107600" target="_blank" rel="noopener">DOI</a></li>
+            </ol>
+          </section>
+        </article>
+      </div>
+    </main>
+    <script src="./script.js"></script>
+    <footer>
+      <p>Iman Jasni · MEng Dissertation Monograph</p>
+      <a href="./sources.html#coursework">Sources</a>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+  </body>
+</html>

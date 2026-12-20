@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Online project monograph: retractable pipeline inspection gauge prototype validation and deployable redesign by Iman Jasni, MEng Group 9, 2024–2025.">
+    <title>Retractable Pipeline Inspection Gauge — Iman Jasni (Project Monograph)</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./index.html"><span class="brand-mark">IJ</span><span>Iman Jasni</span></a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav"><span class="sr-only">Toggle navigation</span><span aria-hidden="true">☰</span></button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="./index.html">Summary</a><a href="./fusion.html">Fusion</a><a href="./coursework_2.html">Coursework 2</a><a href="./rover.html">Robotics</a><a href="./evidence.html">Evidence</a><a href="./astro.html">Astro</a><a href="./creative.html">Creative</a><a href="./skills.html">Skill atlas</a>
+        <button id="theme-button" class="theme-button" type="button">Dark mode</button>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero page-hero" aria-labelledby="hero-title">
+        <p class="eyebrow">MEng Group Design 4 · Group 9 · 2024–2025</p>
+        <h1 id="hero-title">Retractable pipeline inspection gauge</h1>
+        <p class="hero-copy">
+          A team hardware and systems project combining a 200 mm ProtoPIG
+          testbed, experimental validation and a deployable 28–36 inch
+          oil-pipeline concept — presented as an online project monograph.
+        </p>
+
+        <div class="paper-meta-strip" aria-label="Project metadata">
+          <span><strong>Project:</strong> MEng Group Design 4</span>
+          <span><strong>Team:</strong> University of Manchester, Group 9</span>
+          <span><strong>Prototype:</strong> 200 mm retractable-disc PIG</span>
+          <span><strong>Scale:</strong> 28–36 inch oil pipeline</span>
+          <button type="button" class="button button-secondary" data-copy-bibtex>Copy BibTeX</button>
+        </div>
+
+        <div class="audience-bar" aria-label="Reading tracks">
+          <span><strong>Jump by reader:</strong></span>
+          <a class="fig-ref" href="#sec-abstract">Abstract &amp; claims</a>
+          <a class="fig-ref" href="#sec-design">System design</a>
+          <a class="fig-ref" href="#sec-method">Method &amp; validation</a>
+          <a class="fig-ref" href="#sec-results">Results &amp; evidence</a>
+          <a class="fig-ref" href="#sec-limits">Limits &amp; caveats</a>
+          <a class="fig-ref" href="#sec-refs">References</a>
+        </div>
+
+        <details class="depth-panel">
+          <summary>Project citation &amp; BibTeX</summary>
+          <pre id="bibtex-block" class="terminal">@misc{group9pig2025,
+  author       = {Iman Jasni and MEng Group 9},
+  title        = {Retractable Pipeline Inspection Gauge:
+                  ProtoPIG Validation and Deployable Redesign},
+  institution  = {The University of Manchester},
+  year         = {2025},
+  note         = {MEng Group Design 4}
+}</pre>
+        </details>
+      </section>
+
+      <div class="page-layout">
+        <aside class="table-of-contents" aria-label="Sections">
+          <p class="toc-label">Article outline</p>
+          <a href="#sec-abstract">1. Abstract &amp; scope</a>
+          <a href="#sec-problem">2. Problem &amp; requirement</a>
+          <a href="#sec-design">3. System architecture</a>
+          <a href="#sec-method">4. Method &amp; validation</a>
+          <a href="#sec-results">5. Results &amp; evidence</a>
+          <a href="#sec-deployable">6. Deployable redesign</a>
+          <a href="#sec-role">7. My contribution</a>
+          <a href="#sec-limits">8. Evidence limits</a>
+          <a href="#sec-refs">9. References</a>
+        </aside>
+
+        <article>
+          <section id="sec-abstract" class="content-section">
+            <p class="section-number">01 / Abstract &amp; claims ledger</p>
+            <h2>Can a PIG retract when it encounters a restriction?</h2>
+            <p class="lead">
+              The project investigated whether a retractable-disc pipeline
+              inspection gauge could recover from a blocked or restricted
+              section without relying only on increased pipeline pressure.
+            </p>
+            <div class="evidence-grid">
+              <div>
+                <span>Demonstrated</span>
+                <h3>Prototype retraction</h3>
+                <p>A 200 mm ProtoPIG achieved a measured 15.4 mm net contraction through its retractable-disc mechanism.</p>
+              </div>
+              <div>
+                <span>Validated</span>
+                <h3>Assembly &amp; flow behaviour</h3>
+                <p>Prototype assembly, watertightness, bend navigation and wet/dry pipe trials exposed both capability and failure modes.</p>
+              </div>
+              <div>
+                <span>Conceptual</span>
+                <h3>28–36 inch deployable PIG</h3>
+                <p>FEA, CFD, DfA and product requirements supported a scaled concept, but not a field-deployed product.</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="sec-problem" class="content-section">
+            <p class="section-number">02 / Problem &amp; requirement</p>
+            <h2>Blocked PIGs can stop an entire pipeline operation.</h2>
+            <p>
+              Conventional PIGs can become trapped by debris, dents, wax build-up,
+              high friction or changes in pipe geometry. The usual recovery method
+              is to increase pressure or reverse flow, which can be slow, difficult
+              and potentially damaging.
+            </p>
+            <p>
+              The project therefore introduced a recoverability requirement:
+              the PIG should be able to contract its external discs, reduce its
+              envelope and pass through a restricted section before re-expanding.
+            </p>
+            <div class="callout">
+              <p class="callout-title">Core engineering question</p>
+              <p>
+                Could a compact actuation system provide sufficient contraction,
+                alignment and sealing without compromising the PIG’s ability to
+                move through a pipe under fluid flow?
+              </p>
+            </div>
+          </section>
+
+          <section id="sec-design" class="content-section">
+            <p class="section-number">03 / System architecture</p>
+            <h2>Mechanical retraction, electronic control and fluid path.</h2>
+            <p>
+              The ProtoPIG used retractable discs driven by a scroll-plate
+              mechanism. Two geared NEMA 17 stepper motors were commanded through
+              DRV8825 drivers by an ESP32 development board, with Bluetooth used
+              for wireless activation.
+            </p>
+
+            <figure class="media-stage">
+              <img src="./assets/pig-functional-block-diagram.png" alt="Functional block diagram for the ProtoPIG system" loading="lazy">
+              <figcaption>
+                <strong>System view:</strong> functional relationships between
+                control, actuation, retraction mechanics and pipeline flow.
+              </figcaption>
+            </figure>
+
+            <div class="feature-grid">
+              <div class="feature-card"><span>Mechanism</span><h3>Scroll-plate retraction</h3><p>A rotating plate converted motor motion into controlled disc contraction and expansion.</p></div>
+              <div class="feature-card"><span>Control</span><h3>ESP32 + DRV8825</h3><p>Bluetooth-enabled control drove two geared NEMA 17 stepper motors inside the compact chassis.</p></div>
+              <div class="feature-card"><span>Flow</span><h3>Bypass and rotary valves</h3><p>Controlled bypass flow was considered for cleaning, propulsion and speed regulation in the deployable concept.</p></div>
+            </div>
+
+            <figure class="media-stage">
+              <img src="./assets/pig-cad-overview.png" alt="CAD overview of the ProtoPIG assembly" loading="lazy">
+              <figcaption>
+                <strong>CAD overview:</strong> the physical arrangement of the
+                chassis, discs, motor mounts, guides and electronics package.
+              </figcaption>
+            </figure>
+          </section>
+
+          <section id="sec-method" class="content-section">
+            <p class="section-number">04 / Method &amp; validation</p>
+            <h2>A design route that moved between assembly, test and simulation.</h2>
+            <p>
+              Validation was deliberately cross-method: physical assembly exposed
+              alignment, sealing and fabrication issues; measurements quantified
+              contraction and motion; FEA checked structural response; CFD
+              examined pressure and velocity changes; and DfA calculations tested
+              whether the system could be assembled and repaired efficiently.
+            </p>
+
+            <div class="timeline">
+              <article>
+                <p class="timeline-date">01 / Assembly</p>
+                <h3>Build the 200 mm testbed</h3>
+                <p>Fabricate and assemble the chassis, discs, motor mounts, electronics and sealing components.</p>
+              </article>
+              <article>
+                <p class="timeline-date">02 / Bench test</p>
+                <h3>Measure contraction and alignment</h3>
+                <p>Record disc radius change, check symmetry and identify manufacturing or misalignment effects.</p>
+              </article>
+              <article>
+                <p class="timeline-date">03 / Pipe test</p>
+                <h3>Observe dry and wet flow behaviour</h3>
+                <p>Track PIG motion through pipe sections, bends and obstruction points under controlled flow.</p>
+              </article>
+              <article>
+                <p class="timeline-date">04 / Analyse</p>
+                <h3>Compare FEA, CFD and physical evidence</h3>
+                <p>Use simulation to investigate stress, pressure, velocity and vulnerable points without replacing measured evidence.</p>
+              </article>
+            </div>
+
+            <div class="gallery">
+              <figure>
+                <img src="./assets/pig-prototype-bench.jpeg" alt="ProtoPIG prototype during bench work" loading="lazy">
+                <figcaption><strong>Prototype bench work:</strong> assembly and recovery-mechanism inspection.</figcaption>
+              </figure>
+              <figure>
+                <img src="./assets/pig-prototype-assembly.jpeg" alt="ProtoPIG assembly and electronics" loading="lazy">
+                <figcaption><strong>Assembly view:</strong> electronics, motor and mechanism integration.</figcaption>
+              </figure>
+            </div>
+          </section>
+
+          <section id="sec-results" class="content-section">
+            <p class="section-number">05 / Results &amp; evidence</p>
+            <h2>Measured capability, with failure modes made visible.</h2>
+            <p>
+              The prototype demonstrated the intended retraction behaviour, but
+              the result was not a clean pass/fail. The measured contraction was
+              larger than the ideal target, while disc symmetry degraded during
+              motion. Assembly, sealing and material issues also changed how the
+              design behaved in practice.
+            </p>
+
+            <div class="data-table-wrap">
+              <table>
+                <thead>
+                  <tr><th>Evidence</th><th>Reported value</th><th>Interpretation</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>Net disc contraction</td><td>15.4 mm</td><td>Measured radial change; manufacturing defects and misalignment likely contributed.</td></tr>
+                  <tr><td>Prototype assembly</td><td>38–42 min</td><td>Reported practical assembly range; separate DfA estimates were lower.</td></tr>
+                  <tr><td>Wet/dry pipe trials</td><td>~0.45–0.54 m/s</td><td>Observed motion range, with velocity changes around pipe intersections.</td></tr>
+                  <tr><td>Deployable envelope</td><td>28–36 inch</td><td>Scaled concept for oil pipelines, not a tested field system.</td></tr>
+                  <tr><td>Operating pressure</td><td>Up to 90 bar</td><td>Product requirement for the deployable concept.</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="callout">
+              <p class="callout-title">Engineering interpretation</p>
+              <p>
+                The prototype proved that a disc-retraction concept could function
+                and revealed where the design was fragile. It did not prove that
+                the deployable 28–36 inch product would meet all field requirements.
+              </p>
+            </div>
+
+            <figure class="media-stage">
+              <img src="./assets/pig-retracted-fluid-annotated.png" alt="Annotated CFD view of retracted PIG flow condition" loading="lazy">
+              <figcaption>
+                <strong>Retracted flow condition:</strong> annotated view of the
+                pressure and velocity path around the contracted PIG.
+              </figcaption>
+            </figure>
+          </section>
+
+          <section id="sec-deployable" class="content-section">
+            <p class="section-number">06 / Deployable redesign</p>
+            <h2>Scaling the mechanism without copying the prototype directly.</h2>
+            <p>
+              The deployable concept extended the 200 mm testbed to 28–36 inch
+              oil pipelines. The redesign introduced a more repairable chassis,
+              rotary bypass valves, guide wheels, a sealed electronics chamber,
+              a service hatch and a revised scroll-plate mechanism.
+            </p>
+            <div class="evidence-grid">
+              <div><span>Mechanism</span><h3>Lathe-style scroll plate</h3><p>Improved contraction stability compared with the prototype’s initial mechanism.</p></div>
+              <div><span>Flow</span><h3>Rotary bypass valves</h3><p>Regulated bypass flow to support debris movement and speed control.</p></div>
+              <div><span>Protection</span><h3>Sealed electronics</h3><p>Chamber, hatch and guide-wheel concepts addressed serviceability and the IP68/ATEX target.</p></div>
+            </div>
+            <p>
+              FEA and CFD were used to compare the prototype and deployable
+              concept. FTA and DfA work then targeted repairability, vulnerable
+              points and assembly efficiency. These analyses informed the design,
+              but the deployable product remained a concept rather than a tested
+              field unit.
+            </p>
+          </section>
+
+          <section id="sec-role" class="content-section">
+            <p class="section-number">07 / My contribution</p>
+            <h2>Co-leading validation, while supporting build and planning.</h2>
+            <ul class="workflow-list">
+              <li><strong>Technical validation:</strong> co-led FEA and test evidence work with Ammar.</li>
+              <li><strong>Prototype assembly:</strong> supported mechanical integration and recovery-mechanism assembly.</li>
+              <li><strong>Manufacturability:</strong> contributed to BoM and DfA reviews.</li>
+              <li><strong>Project planning:</strong> supported Gantt/schedule updates and task coordination.</li>
+            </ul>
+          </section>
+
+          <section id="sec-limits" class="content-section">
+            <p class="section-number">08 / Evidence limits</p>
+            <h2>What the project can and cannot claim.</h2>
+            <ul class="workflow-list">
+              <li><strong>Prototype scale:</strong> a 200 mm testbed does not prove 28–36 inch field performance.</li>
+              <li><strong>Symmetry:</strong> the discs did not maintain perfect symmetry during motion, despite reaching a circular expanded/contracted state.</li>
+              <li><strong>Assembly metric:</strong> reported 38–42 minute assembly should be distinguished from lower theoretical DfA estimates.</li>
+              <li><strong>Environmental protection:</strong> IP68 and ATEX were targets, not certified outcomes.</li>
+              <li><strong>Internal discrepancies:</strong> report revisions contain conflicting material, torque and cost references; published claims should follow the latest verified evidence.</li>
+            </ul>
+          </section>
+
+          <section id="sec-refs" class="content-section">
+            <p class="section-number">09 / References</p>
+            <ol class="citation-list">
+              <li>University of Manchester MEng Group 9. (2025). <em>Group Design Report: Retractable Pipeline Inspection Gauge.</em> MEng Group Design 4.</li>
+              <li>University of Manchester MEng Group 9. (2025). <em>Prototype assembly, testing and deployable redesign records.</em></li>
+              <li>University of Manchester MEng Group 9. (2025). <em>FEA, CFD, DfA and project planning evidence.</em></li>
+            </ol>
+          </section>
+        </article>
+      </div>
+    </main>
+
+    <footer>
+      <p>Iman Jasni · MEng Group Design 4 Project Monograph</p>
+      <a href="./coursework_2.html">Coursework 2</a>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+    <script src="./script.js"></script>
+  </body>
+</html>

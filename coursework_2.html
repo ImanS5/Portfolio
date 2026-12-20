@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Undergraduate engineering coursework by Iman Jasni: laser micromachining, pipeline inspection gauge design, and fusion-superconductor foresight.">
+    <title>Coursework 2 — Iman Jasni</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./index.html" aria-label="Iman Jasni home">
+        <span class="brand-mark">IJ</span><span>Iman Jasni</span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Toggle navigation</span><span aria-hidden="true">☰</span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="./index.html">Summary</a>
+        <a href="./fusion.html">Fusion</a>
+        <a href="./coursework_2.html">Coursework</a>
+        <a href="./rover.html">Robotics</a>
+        <a href="./evidence.html">Evidence</a>
+        <a href="./astro.html">Astro</a>
+        <a href="./creative.html">Creative</a>
+        <a href="./skills.html">Skill atlas</a>
+        <button id="theme-button" class="theme-button" type="button">Dark mode</button>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero page-hero" aria-labelledby="hero-title">
+        <p class="eyebrow">Coursework · 2024–2025</p>
+        <h1 id="hero-title">Engineering research, systems design &amp; foresight.</h1>
+        <p class="hero-copy">
+          Three coursework projects spanning experimental laser micromachining,
+          team-based hardware and FEA/CFD validation for a retractable pipeline
+          inspection gauge, and strategic foresight on superconducting magnets
+          for commercial fusion.
+        </p>
+      </section>
+
+      <div class="page-layout">
+        <aside class="table-of-contents" aria-label="Sections">
+          <p class="toc-label">On this page</p>
+          <a href="#overview">Overview</a>
+          <a href="#projects">Coursework projects</a>
+          <a href="#pig-project">PIG project</a>
+          <a href="#connection">Connection</a>
+        </aside>
+
+        <article>
+          <section id="overview" class="content-section">
+            <p class="section-number">01 / Overview</p>
+            <h2>Three projects, one evidence-led engineering approach.</h2>
+            <p class="lead">
+              Each project asked a different question, but all required a clear
+              distinction between what was demonstrated, what was inferred, and
+              what remained outside the available evidence.
+            </p>
+            <div class="feature-grid">
+              <div class="feature-card">
+                <span>Experimental</span>
+                <h3>Laser micromachining</h3>
+                <p>UV processing, parameter control, characterisation and evidence limits.</p>
+              </div>
+              <div class="feature-card">
+                <span>Hardware</span>
+                <h3>Retractable PIG</h3>
+                <p>Mechanical design, assembly, FEA/CFD validation and deployable scaling.</p>
+              </div>
+              <div class="feature-card">
+                <span>Strategic</span>
+                <h3>Fusion foresight</h3>
+                <p>Technology comparison, supply-chain constraints and roadmapping.</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="projects" class="content-section">
+            <p class="section-number">02 / Coursework projects</p>
+            <h2>Open each project at the level of detail you need.</h2>
+            <div class="project-grid">
+              <a class="project-card" href="./laser demo.html">
+                <span>MEng dissertation · 2024</span>
+                <h3>Laser micromachining &amp; surface engineering</h3>
+                <p>
+                  UV laser processing of flexible graphite, picosecond/nanosecond
+                  comparison, SEM, optical profilometry, UV-Vis and evidence limits.
+                </p>
+              </a>
+
+              <a class="project-card" href="./pig.html">
+                <span>MEng Group Design 4 · 2024–2025</span>
+                <h3>Retractable pipeline inspection gauge</h3>
+                <p>
+                  ProtoPIG and deployable PIG development using retractable discs,
+                  scroll-plate actuation, ESP32 control, FEA/CFD and DfA/BOM checks.
+                </p>
+              </a>
+
+              <a class="project-card" href="./foresight.html">
+                <span>Engineering foresight · 2025</span>
+                <h3>Superconducting magnets for commercial fusion</h3>
+                <p>
+                  REBCO, Nb₃Sn, cryogenic bottlenecks, supply-chain scaling and
+                  readiness timelines toward commercial fusion deployment.
+                </p>
+              </a>
+            </div>
+          </section>
+
+          <section id="pig-project" class="content-section">
+            <p class="section-number">03 / Pipeline inspection gauge</p>
+            <h2>A retractable PIG designed to recover from blocked pipeline sections.</h2>
+            <p class="lead">
+              The team developed a 200 mm ProtoPIG and a deployable concept for
+              28–36 inch oil pipelines. The retractable-disc mechanism was intended
+              to reduce the device diameter when debris or a restricted section
+              prevented normal passage.
+            </p>
+            <p>
+              The work combined mechanical design, electronics integration,
+              fabrication, assembly and validation. A Bluetooth-enabled ESP32
+              commanded NEMA 17 stepper motors through a scroll-plate mechanism,
+              while the prototype was tested for contraction, alignment,
+              watertightness and flow behaviour.
+            </p>
+
+            <div class="evidence-grid">
+              <div>
+                <span>Prototype</span>
+                <h3>200 mm ProtoPIG</h3>
+                <p>Retractable discs, NEMA 17 motors, ESP32 control and a compact electronics package.</p>
+              </div>
+              <div>
+                <span>Measured result</span>
+                <h3>15.4 mm net contraction</h3>
+                <p>The measured radial change exceeded the ideal target, with manufacturing defects and misalignment identified as contributors.</p>
+              </div>
+              <div>
+                <span>Deployable scale</span>
+                <h3>28–36 inch pipeline concept</h3>
+                <p>Designed for oil-pipeline operating conditions up to 90 bar, with bypass flow and rotary valves supporting deployment.</p>
+              </div>
+            </div>
+
+            <div class="callout">
+              <p class="callout-title">My role and evidence route</p>
+              <p>
+                Co-led technical validation and FEA/CFD work with Ammar, and
+                supported assembly, design-for-assembly checks, bill-of-materials
+                development and project planning. The final claims were checked
+                against prototype measurements, simulation outputs and the
+                deployable-product requirements.
+              </p>
+            </div>
+          </section>
+
+          <section id="connection" class="content-section">
+            <p class="section-number">04 / Connection between projects</p>
+            <h2>Physical constraints, system behaviour and deployment trade-offs.</h2>
+            <p>
+              The laser project tested a constrained manufacturing process. The PIG
+              project integrated mechanical, electronic and fluid behaviour into a
+              working prototype. The foresight project mapped how technical
+              readiness, supply chains and infrastructure could shape a future
+              energy system.
+            </p>
+            <div class="callout">
+              <p class="callout-title">The shared engineering pattern</p>
+              <p>
+                Define the requirement, select evidence, test assumptions,
+                reconcile discrepancies and state what the evidence cannot support.
+              </p>
+            </div>
+            <a class="button button-primary" href="./laser demo.html">Open the laser dissertation</a>
+            <a class="button button-secondary" href="./foresight.html">Open the foresight report</a>
+          </section>
+        </article>
+      </div>
+    </main>
+
+    <footer>
+      <p>Iman Jasni · Undergraduate coursework</p>
+      <a href="./sources.html#coursework">Sources &amp; citations</a>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+    <script src="./script.js"></script>
+  </body>
+</html>
